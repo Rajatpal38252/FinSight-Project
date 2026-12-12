@@ -89,7 +89,7 @@ All financial records are synthetic, generated using random seed 42, and cover J
 
 - The project uses synthetic financial data.
 - Oracle SQL and PL/SQL scripts were successfully executed and validated using Oracle FreeSQL. All six tables, 1,149 imported records, eight analytical queries, and the PL/SQL budget reporting procedure were verified.
-- Enhanced Power BI interactions require live verification.
+- The five-page Power BI dashboard was manually checked in Power BI Desktop, including month, category and payment method slicers and category drill-through. Some visual and DAX context refinements remain.
 - Automated tests validate the data pipeline rather than the dashboard interface.
 
 ## AI Usage Disclosure
