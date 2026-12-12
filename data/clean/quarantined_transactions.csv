@@ -1,0 +1,8 @@
+transaction_id,transaction_date,transaction_type,category,subcategory,amount_inr,payment_method,description,month,quarantine_reason
+TXN0662,2025-09-05,Expense,Transportation,Cab & Auto,-1200.0,Credit Card,Negative charge error,2025-09,Non-positive amount_inr (<= 0)
+TXN0663,2025-08-14,Expense,Utilities,Electricity,,Net Banking,Missing bill amount,2025-08,Missing or non-numeric amount_inr
+TXN0660,2025-04-12,Expense,Food & Dining,Food Delivery,-450.0,UPI,Corrupted negative refund entry,2025-04,Non-positive amount_inr (<= 0)
+TXN0666,invalid-date,Expense,Education,Books & Supplies,650.0,Debit Card,Corrupted date string,2025-07,Invalid or unparseable transaction_date
+TXN0665,2025-02-30,Expense,Entertainment,Movies & Events,420.0,UPI,Impossible calendar date,2025-02,Invalid or unparseable transaction_date
+TXN0664,2025-11-20,Expense,Healthcare,Pharmacy,,Cash,Unreadable receipt amount,2025-11,Missing or non-numeric amount_inr
+TXN0661,2025-06-18,Expense,Shopping,Clothing,0.0,Debit Card,Zero-amount test swipe,2025-06,Non-positive amount_inr (<= 0)

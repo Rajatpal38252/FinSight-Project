@@ -1,0 +1,12 @@
+category_id,category_name,category_type
+1,Education,Expense
+2,Entertainment,Expense
+3,Food & Dining,Expense
+4,Healthcare,Expense
+5,Miscellaneous,Expense
+6,Shopping,Expense
+7,Transportation,Expense
+8,Utilities,Expense
+9,Cashback & Rewards,Income
+10,Freelance & Bonus,Income
+11,Salary & Stipend,Income

@@ -1,0 +1,110 @@
+================================================================================
+FinSight — Personal Finance Analytics
+DAX Measures Library (for Power BI Desktop)
+Create a dedicated "_Measures" table (Home -> Enter Data -> Name: _Measures)
+and paste each measure below using "New Measure".
+================================================================================
+
+-- 1. Total Income (INR)
+-- Sums all transaction amounts classified as Income.
+Total Income =
+CALCULATE(
+    SUM(fact_transactions[amount_inr]),
+    fact_transactions[transaction_type] = "Income"
+)
+
+-- 2. Total Expenditure (INR)
+-- Sums all transaction amounts classified as Expense.
+Total Expenditure =
+CALCULATE(
+    SUM(fact_transactions[amount_inr]),
+    fact_transactions[transaction_type] = "Expense"
+)
+
+-- 3. Net Savings (INR)
+-- Subtracts Total Expenditure from Total Income.
+Net Savings =
+[Total Income] - [Total Expenditure]
+
+-- 4. Savings Rate (%)
+-- Safely divides Net Savings by Total Income, returning 0 if Income is zero.
+Savings Rate =
+DIVIDE([Net Savings], [Total Income], 0)
+
+-- 5. Total Budget (INR)
+-- Sums planned category budgets from fact_budgets without transaction fan-out.
+Total Budget =
+SUM(fact_budgets[budget_amount_inr])
+
+-- 6. Budget Variance (INR)
+-- Positive means remaining unspent budget; negative means overspent.
+Budget Variance =
+[Total Budget] - [Total Expenditure]
+
+-- 7. Budget Utilization (%)
+-- Safely divides Total Expenditure by Total Budget.
+Budget Utilization =
+DIVIDE([Total Expenditure], [Total Budget], 0)
+
+-- 8. Budget Status Label
+-- Classifies category or monthly spend against budget thresholds (85% / 100%).
+Budget Status =
+VAR _util = [Budget Utilization]
+RETURN
+IF(
+    [Total Budget] = 0,
+    "No Budget",
+    IF(
+        _util > 1,
+        "Over Budget",
+        IF(_util >= 0.85, "Near Limit", "Within Budget")
+    )
+)
+
+-- 9. Average Monthly Expenditure (INR)
+-- Divides Total Expenditure by the number of distinct months in the filter context.
+Avg Monthly Expenditure =
+VAR _months = DISTINCTCOUNT(dim_month[month_year])
+RETURN
+DIVIDE([Total Expenditure], _months, 0)
+
+-- 10. Previous Month Expenditure (INR)
+-- Uses Time Intelligence on dim_date (requires dim_date marked as Date Table).
+Prev Month Expenditure =
+CALCULATE(
+    [Total Expenditure],
+    DATEADD(dim_date[date_key], -1, MONTH)
+)
+
+-- 11. Month-over-Month Expense Change (%)
+-- Calculates percentage growth or drop in spending compared to the previous month.
+MoM Expense Change % =
+VAR _prev = [Prev Month Expenditure]
+RETURN
+IF(
+    ISBLANK(_prev) || _prev = 0,
+    BLANK(),
+    DIVIDE([Total Expenditure] - _prev, _prev, 0)
+)
+
+-- 12. Total Transactions Count
+-- Counts rows in fact_transactions under the active filter context.
+Transaction Count =
+COUNTROWS(fact_transactions)
+
+-- 13. Savings Status Color Hex (for Conditional Formatting)
+-- Returns Green (#10B981) for positive/surplus savings and Red (#EF4444) for deficit.
+Savings Color =
+IF([Net Savings] >= 0, "#10B981", "#EF4444")
+
+-- 14. Budget Status Color Hex (for Conditional Formatting)
+-- Returns Red (#EF4444) when over budget, Orange (#F97316) near limit, Green (#10B981) safe.
+Budget Status Color =
+VAR _util = [Budget Utilization]
+RETURN
+SWITCH(
+    TRUE(),
+    _util > 1, "#EF4444",
+    _util >= 0.85, "#F97316",
+    "#10B981"
+)

@@ -1,0 +1,660 @@
+transaction_id,date_key,category_id,payment_method_id,transaction_type,subcategory,amount_inr,description
+TXN0001,2025-01-01,11,4,Income,Monthly Stipend,38413.83,Monthly internship stipend / allowance
+TXN0041,2025-01-01,3,1,Expense,Restaurants,534.59,Weekend family meal
+TXN0046,2025-01-03,3,1,Expense,Restaurants,973.94,Weekend family meal
+TXN0005,2025-01-04,8,1,Expense,Rent & Maintenance,6356.06,Monthly PG / flat rent
+TXN0020,2025-01-04,2,3,Expense,Movies & Events,234.31,Weekend movie ticket
+TXN0025,2025-01-04,3,1,Expense,Groceries,1294.81,Fresh vegetables and dairy
+TXN0053,2025-01-04,7,4,Expense,Metro & Bus,116.66,Daily college bus pass
+TXN0027,2025-01-05,1,2,Expense,Online Subscriptions,675.39,Coding platform monthly plan
+TXN0007,2025-01-06,3,1,Expense,Restaurants,892.71,Weekend family meal
+TXN0028,2025-01-06,3,1,Expense,Food Delivery,200.81,Zomato lunch delivery
+TXN0044,2025-01-06,7,1,Expense,Metro & Bus,42.51,Metro smart card recharge
+TXN0014,2025-01-09,2,1,Expense,Weekend Outings,940.55,Day trip outing expenses
+TXN0024,2025-01-09,3,1,Expense,Coffee & Snacks,207.96,Bakery snacks
+TXN0031,2025-01-09,7,1,Expense,Fuel,428.59,Two-wheeler petrol refill
+TXN0051,2025-01-09,2,3,Expense,Movies & Events,288.76,College fest concert pass
+TXN0030,2025-01-10,6,5,Expense,Clothing,1643.19,Casual apparel purchase
+TXN0035,2025-01-10,1,4,Expense,Course Fees,1787.67,Certification module fee
+TXN0040,2025-01-11,7,1,Expense,Metro & Bus,178.96,Daily college bus pass
+TXN0023,2025-01-12,3,2,Expense,Groceries,1358.85,Monthly pantry restock
+TXN0033,2025-01-12,6,4,Expense,Personal Care,172.75,Haircut and salon
+TXN0006,2025-01-14,1,2,Expense,Course Fees,1348.61,Certification module fee
+TXN0012,2025-01-14,1,1,Expense,Books & Supplies,820.84,Lab printouts & binding
+TXN0015,2025-01-14,6,1,Expense,Clothing,761.88,College formal wear
+TXN0026,2025-01-15,3,3,Expense,Food Delivery,268.39,Late night snack order
+TXN0036,2025-01-17,3,3,Expense,Groceries,919.24,Fresh vegetables and dairy
+TXN0038,2025-01-17,3,1,Expense,Coffee & Snacks,91.28,Evening tea and snacks
+TXN0016,2025-01-18,6,2,Expense,Electronics,2195.48,Earphones replacement
+TXN0003,2025-01-20,10,1,Income,Data & Tutoring Gig,8066.84,Freelance analytics / peer tutoring payout
+TXN0037,2025-01-20,2,1,Expense,Streaming Apps,577.8,OTT monthly subscription
+TXN0034,2025-01-21,3,1,Expense,Food Delivery,234.29,Late night snack order
+TXN0022,2025-01-22,7,1,Expense,Cab & Auto,233.62,Uber ride to station
+TXN0049,2025-01-23,6,1,Expense,Personal Care,222.48,Toiletries and grooming
+TXN0050,2025-01-23,5,1,Expense,Travel & Misc,851.78,Courier and parcel charges
+TXN0008,2025-01-24,5,1,Expense,Emergency Misc,701.52,Urgent document attestation
+TXN0042,2025-01-24,3,2,Expense,Restaurants,428.69,Dinner with friends
+TXN0010,2025-01-25,3,1,Expense,Food Delivery,414.78,Swiggy dinner order
+TXN0029,2025-01-25,3,5,Expense,Groceries,954.66,Local supermarket groceries
+TXN0002,2025-01-26,10,4,Income,Data & Tutoring Gig,7684.21,Freelance analytics / peer tutoring payout
+TXN0013,2025-01-26,3,1,Expense,Restaurants,415.56,Dinner with friends
+TXN0032,2025-01-26,4,1,Expense,Doctor Consultation,610.42,General physician visit
+TXN0018,2025-01-27,8,1,Expense,Electricity,661.22,Monthly electricity bill
+TXN0039,2025-01-27,5,4,Expense,Emergency Misc,681.57,Unplanned repair expense
+TXN0009,2025-01-29,3,5,Expense,Groceries,1057.69,Monthly pantry restock
+TXN0045,2025-01-29,1,2,Expense,Books & Supplies,569.87,Lab printouts & binding
+TXN0052,2025-01-29,3,2,Expense,Food Delivery,483.01,Late night snack order
+TXN0011,2025-01-30,7,3,Expense,Metro & Bus,160.57,Daily college bus pass
+TXN0021,2025-01-30,7,2,Expense,Metro & Bus,130.19,Metro smart card recharge
+TXN0048,2025-01-30,1,1,Expense,Exam & Workshop,522.12,College seminar pass
+TXN0004,2025-01-31,9,1,Income,UPI Cashback & Merit,1183.21,No description provided
+TXN0017,2025-01-31,3,1,Expense,Groceries,791.65,Local supermarket groceries
+TXN0019,2025-01-31,1,1,Expense,Online Subscriptions,769.34,Coding platform monthly plan
+TXN0043,2025-01-31,8,5,Expense,Electricity,925.84,Prepaid meter recharge
+TXN0047,2025-01-31,3,1,Expense,Coffee & Snacks,135.54,Evening tea and snacks
+TXN0054,2025-01-31,7,3,Expense,Metro & Bus,82.6,City metro commute
+TXN0063,2025-02-01,6,1,Expense,Personal Care,189.06,No description provided
+TXN0090,2025-02-01,4,1,Expense,Diagnostics,484.35,Annual blood test panel
+TXN0075,2025-02-03,2,2,Expense,Weekend Outings,1152.5,Friends bowling & cafe
+TXN0059,2025-02-04,8,1,Expense,Rent & Maintenance,5869.29,Monthly PG / flat rent
+TXN0076,2025-02-04,3,2,Expense,Food Delivery,265.65,Zomato lunch delivery
+TXN0100,2025-02-04,7,1,Expense,Cab & Auto,304.41,Auto rickshaw commute
+TXN0106,2025-02-04,7,1,Expense,Fuel,1192.08,Fuel station top-up
+TXN0055,2025-02-05,11,4,Income,Monthly Stipend,36366.07,Monthly internship stipend / allowance
+TXN0074,2025-02-05,4,2,Expense,Pharmacy,724.09,First-aid pharmacy purchase
+TXN0103,2025-02-05,3,2,Expense,Food Delivery,417.07,Swiggy dinner order
+TXN0069,2025-02-06,7,1,Expense,Metro & Bus,108.3,City metro commute
+TXN0079,2025-02-06,1,1,Expense,Online Subscriptions,763.59,E-book pass
+TXN0098,2025-02-07,6,1,Expense,Personal Care,245.63,Haircut and salon
+TXN0065,2025-02-09,8,3,Expense,Water & Gas,641.22,Monthly water utility
+TXN0091,2025-02-09,6,1,Expense,Home Essentials,429.93,Bedding purchase
+TXN0056,2025-02-10,10,1,Income,Data & Tutoring Gig,4377.04,Freelance analytics / peer tutoring payout
+TXN0082,2025-02-11,2,1,Expense,Weekend Outings,1143.8,Day trip outing expenses
+TXN0058,2025-02-12,9,1,Income,UPI Cashback & Merit,876.73,Cashback / merit reward credit
+TXN0064,2025-02-12,3,1,Expense,Restaurants,330.4,Weekend family meal
+TXN0085,2025-02-13,3,1,Expense,Food Delivery,592.7,Swiggy dinner order
+TXN0096,2025-02-13,6,1,Expense,Clothing,2185.67,College formal wear
+TXN0099,2025-02-13,6,1,Expense,Electronics,2235.39,Computer mouse & pad
+TXN0057,2025-02-14,10,6,Income,Data & Tutoring Gig,4363.23,Freelance analytics / peer tutoring payout
+TXN0084,2025-02-14,8,2,Expense,Internet & Mobile,459.96,Mobile 5G prepaid recharge
+TXN0105,2025-02-15,2,1,Expense,Streaming Apps,343.14,Music streaming plan
+TXN0071,2025-02-16,8,2,Expense,Internet & Mobile,801.2,Mobile 5G prepaid recharge
+TXN0081,2025-02-16,3,1,Expense,Groceries,1331.02,Fresh vegetables and dairy
+TXN0068,2025-02-17,3,1,Expense,Food Delivery,388.44,Swiggy dinner order
+TXN0072,2025-02-17,3,4,Expense,Restaurants,476.33,Weekend family meal
+TXN0097,2025-02-17,3,3,Expense,Groceries,1378.43,Fresh vegetables and dairy
+TXN0104,2025-02-17,6,1,Expense,Electronics,2231.86,Earphones replacement
+TXN0073,2025-02-18,3,6,Expense,Food Delivery,227.55,Late night snack order
+TXN0088,2025-02-18,5,4,Expense,Bank Charges,212.53,ATM & SMS alert fee
+TXN0067,2025-02-20,8,1,Expense,Electricity,1004.34,Prepaid meter recharge
+TXN0093,2025-02-20,3,3,Expense,Groceries,454.92,Fresh vegetables and dairy
+TXN0086,2025-02-21,7,1,Expense,Metro & Bus,205.32,City metro commute
+TXN0095,2025-02-21,3,1,Expense,Restaurants,1230.8,Campus canteen & cafe
+TXN0070,2025-02-22,4,1,Expense,Fitness & Wellness,662.59,Gym monthly membership
+TXN0087,2025-02-22,5,1,Expense,Emergency Misc,370.22,Unplanned repair expense
+TXN0101,2025-02-22,3,2,Expense,Food Delivery,393.95,Zomato lunch delivery
+TXN0078,2025-02-23,6,1,Expense,Home Essentials,325.37,Hostel room organizer
+TXN0080,2025-02-23,4,1,Expense,Diagnostics,707.01,Annual blood test panel
+TXN0094,2025-02-23,6,1,Expense,Home Essentials,356.59,Bedding purchase
+TXN0060,2025-02-24,3,2,Expense,Groceries,508.61,Local supermarket groceries
+TXN0066,2025-02-24,1,1,Expense,Course Fees,931.65,Technical workshop registration
+TXN0083,2025-02-24,7,1,Expense,Vehicle Maintenance,874.21,Tire puncture repair
+TXN0089,2025-02-24,3,1,Expense,Groceries,474.46,Monthly pantry restock
+TXN0092,2025-02-24,2,3,Expense,Gaming & Hobbies,658.71,Hobby art supplies
+TXN0062,2025-02-25,8,1,Expense,Electricity,790.57,Monthly electricity bill
+TXN0077,2025-02-26,7,1,Expense,Cab & Auto,423.21,Ola cab booking
+TXN0102,2025-02-27,7,1,Expense,Cab & Auto,199.23,Uber ride to station
+TXN0061,2025-02-28,1,4,Expense,Online Subscriptions,489.79,Coding platform monthly plan
+TXN0112,2025-03-01,8,1,Expense,Water & Gas,380.07,Cooking gas cylinder refill
+TXN0110,2025-03-02,8,1,Expense,Rent & Maintenance,5833.34,Monthly PG / flat rent
+TXN0141,2025-03-03,3,5,Expense,Restaurants,1063.21,Campus canteen & cafe
+TXN0107,2025-03-04,11,4,Income,Monthly Stipend,40399.29,Monthly internship stipend / allowance
+TXN0132,2025-03-04,3,5,Expense,Restaurants,755.01,Weekend family meal
+TXN0144,2025-03-05,7,1,Expense,Metro & Bus,76.36,Metro smart card recharge
+TXN0109,2025-03-06,9,1,Income,UPI Cashback & Merit,1907.69,Cashback / merit reward credit
+TXN0116,2025-03-06,8,3,Expense,Water & Gas,459.07,Monthly water utility
+TXN0126,2025-03-06,3,1,Expense,Coffee & Snacks,145.16,Evening tea and snacks
+TXN0137,2025-03-08,6,1,Expense,Home Essentials,223.96,Hostel room organizer
+TXN0139,2025-03-08,8,1,Expense,Electricity,1496.01,No description provided
+TXN0111,2025-03-09,3,3,Expense,Groceries,659.0,Monthly pantry restock
+TXN0142,2025-03-10,7,5,Expense,Metro & Bus,143.48,City metro commute
+TXN0147,2025-03-11,4,2,Expense,Doctor Consultation,758.27,Dental checkup consultation
+TXN0122,2025-03-12,6,1,Expense,Clothing,2112.29,Seasonal footwear shopping
+TXN0135,2025-03-12,3,3,Expense,Groceries,1049.33,Fresh vegetables and dairy
+TXN0155,2025-03-12,3,1,Expense,Restaurants,480.81,Campus canteen & cafe
+TXN0125,2025-03-13,4,1,Expense,Doctor Consultation,447.63,General physician visit
+TXN0156,2025-03-13,7,4,Expense,Metro & Bus,60.17,Metro smart card recharge
+TXN0150,2025-03-14,7,3,Expense,Vehicle Maintenance,839.68,Tire puncture repair
+TXN0133,2025-03-15,5,1,Expense,Travel & Misc,751.45,Outstation train ticket
+TXN0145,2025-03-15,6,5,Expense,Clothing,1327.71,College formal wear
+TXN0154,2025-03-15,7,1,Expense,Metro & Bus,49.17,Daily college bus pass
+TXN0134,2025-03-18,2,1,Expense,Gaming & Hobbies,690.0,Indoor sports & gaming
+TXN0113,2025-03-19,3,5,Expense,Food Delivery,659.21,Zomato lunch delivery
+TXN0120,2025-03-19,7,4,Expense,Metro & Bus,83.86,City metro commute
+TXN0127,2025-03-19,3,2,Expense,Groceries,1079.28,Monthly pantry restock
+TXN0140,2025-03-19,7,1,Expense,Metro & Bus,199.58,City metro commute
+TXN0108,2025-03-20,10,4,Income,Data & Tutoring Gig,8524.29,Freelance analytics / peer tutoring payout
+TXN0115,2025-03-20,3,1,Expense,Groceries,887.1,Monthly pantry restock
+TXN0121,2025-03-20,1,1,Expense,Online Subscriptions,756.74,E-book pass
+TXN0138,2025-03-21,3,2,Expense,Food Delivery,627.82,Swiggy dinner order
+TXN0148,2025-03-21,3,1,Expense,Groceries,668.29,Fresh vegetables and dairy
+TXN0152,2025-03-21,5,1,Expense,Travel & Misc,491.74,Courier and parcel charges
+TXN0143,2025-03-22,6,1,Expense,Personal Care,700.03,Skincare essentials
+TXN0129,2025-03-23,5,1,Expense,Bank Charges,266.7,Annual card maintenance fee
+TXN0130,2025-03-23,7,5,Expense,Cab & Auto,378.18,Auto rickshaw commute
+TXN0114,2025-03-24,3,1,Expense,Restaurants,964.24,Weekend family meal
+TXN0118,2025-03-24,7,1,Expense,Cab & Auto,171.78,Auto rickshaw commute
+TXN0123,2025-03-24,8,2,Expense,Internet & Mobile,853.78,Fiber broadband bill
+TXN0136,2025-03-24,8,1,Expense,Internet & Mobile,799.44,Mobile 5G prepaid recharge
+TXN0146,2025-03-24,6,1,Expense,Clothing,2209.44,Seasonal footwear shopping
+TXN0124,2025-03-27,3,1,Expense,Food Delivery,445.71,Swiggy dinner order
+TXN0149,2025-03-28,3,3,Expense,Food Delivery,575.99,Zomato lunch delivery
+TXN0151,2025-03-28,2,1,Expense,Movies & Events,574.17,Weekend movie ticket
+TXN0119,2025-03-29,3,1,Expense,Groceries,635.42,Monthly pantry restock
+TXN0153,2025-03-30,3,1,Expense,Groceries,585.75,Monthly pantry restock
+TXN0117,2025-03-31,3,1,Expense,Food Delivery,376.29,Late night snack order
+TXN0128,2025-03-31,6,4,Expense,Personal Care,609.25,Skincare essentials
+TXN0131,2025-03-31,3,1,Expense,Restaurants,1007.48,Dinner with friends
+TXN0157,2025-04-01,11,4,Income,Monthly Stipend,38794.92,Monthly internship stipend / allowance
+TXN0169,2025-04-01,3,3,Expense,Restaurants,966.85,Weekend family meal
+TXN0172,2025-04-01,5,4,Expense,Travel & Misc,271.38,Outstation train ticket
+TXN0184,2025-04-01,5,4,Expense,Travel & Misc,697.91,Courier and parcel charges
+TXN0204,2025-04-01,3,2,Expense,Coffee & Snacks,121.09,Evening tea and snacks
+TXN0159,2025-04-03,8,1,Expense,Rent & Maintenance,5956.21,Monthly PG / flat rent
+TXN0193,2025-04-03,3,1,Expense,Food Delivery,456.45,Late night snack order
+TXN0162,2025-04-05,3,1,Expense,Groceries,1312.33,Monthly pantry restock
+TXN0195,2025-04-05,8,1,Expense,Internet & Mobile,766.56,Mobile 5G prepaid recharge
+TXN0163,2025-04-06,3,1,Expense,Groceries,989.76,Local supermarket groceries
+TXN0180,2025-04-06,8,1,Expense,Water & Gas,311.22,Monthly water utility
+TXN0158,2025-04-08,10,1,Income,Data & Tutoring Gig,6087.96,Freelance analytics / peer tutoring payout
+TXN0190,2025-04-08,3,2,Expense,Food Delivery,659.67,Late night snack order
+TXN0200,2025-04-08,3,4,Expense,Groceries,1335.22,Local supermarket groceries
+TXN0189,2025-04-09,3,1,Expense,Groceries,883.77,Fresh vegetables and dairy
+TXN0160,2025-04-10,3,1,Expense,Food Delivery,521.63,Late night snack order
+TXN0161,2025-04-10,4,3,Expense,Pharmacy,410.28,Medicines and vitamins
+TXN0170,2025-04-10,4,1,Expense,Doctor Consultation,419.31,Dental checkup consultation
+TXN0207,2025-04-11,3,2,Expense,Food Delivery,577.23,Swiggy dinner order
+TXN0179,2025-04-12,1,1,Expense,Books & Supplies,920.39,Lab printouts & binding
+TXN0185,2025-04-12,3,1,Expense,Food Delivery,470.49,Swiggy dinner order
+TXN0187,2025-04-12,3,1,Expense,Groceries,1059.33,Local supermarket groceries
+TXN0196,2025-04-12,7,1,Expense,Fuel,1083.74,Fuel station top-up
+TXN0168,2025-04-13,3,1,Expense,Groceries,352.22,Fresh vegetables and dairy
+TXN0202,2025-04-14,3,1,Expense,Groceries,1348.43,Monthly pantry restock
+TXN0205,2025-04-14,7,5,Expense,Cab & Auto,186.77,Auto rickshaw commute
+TXN0191,2025-04-15,3,3,Expense,Groceries,638.36,Local supermarket groceries
+TXN0176,2025-04-17,7,2,Expense,Cab & Auto,407.57,Auto rickshaw commute
+TXN0164,2025-04-18,6,4,Expense,Home Essentials,224.17,Kitchen utensils & storage
+TXN0174,2025-04-18,3,1,Expense,Restaurants,1091.16,Dinner with friends
+TXN0175,2025-04-18,3,2,Expense,Coffee & Snacks,108.2,Evening tea and snacks
+TXN0165,2025-04-19,3,1,Expense,Restaurants,1109.83,Dinner with friends
+TXN0186,2025-04-19,4,1,Expense,Doctor Consultation,458.21,General physician visit
+TXN0171,2025-04-21,3,1,Expense,Food Delivery,675.89,Late night snack order
+TXN0182,2025-04-22,2,4,Expense,Weekend Outings,412.06,Day trip outing expenses
+TXN0199,2025-04-22,8,1,Expense,Water & Gas,365.91,Monthly water utility
+TXN0177,2025-04-23,5,1,Expense,Travel & Misc,550.5,Outstation train ticket
+TXN0181,2025-04-23,8,3,Expense,Electricity,1142.87,Prepaid meter recharge
+TXN0178,2025-04-24,6,4,Expense,Personal Care,215.5,Skincare essentials
+TXN0201,2025-04-24,7,1,Expense,Cab & Auto,327.2,Ola cab booking
+TXN0167,2025-04-25,3,1,Expense,Restaurants,862.71,Campus canteen & cafe
+TXN0206,2025-04-25,2,5,Expense,Streaming Apps,217.79,Music streaming plan
+TXN0183,2025-04-26,2,3,Expense,Movies & Events,348.77,Weekend movie ticket
+TXN0194,2025-04-26,6,1,Expense,Personal Care,257.53,Skincare essentials
+TXN0198,2025-04-26,3,1,Expense,Food Delivery,404.93,Late night snack order
+TXN0173,2025-04-27,6,1,Expense,Personal Care,321.18,Skincare essentials
+TXN0192,2025-04-27,4,5,Expense,Fitness & Wellness,988.54,Yoga mat & wellness
+TXN0166,2025-04-28,7,1,Expense,Cab & Auto,513.71,Ola cab booking
+TXN0188,2025-04-29,3,4,Expense,Groceries,1133.78,Fresh vegetables and dairy
+TXN0197,2025-04-29,3,1,Expense,Coffee & Snacks,79.08,Evening tea and snacks
+TXN0203,2025-04-29,3,1,Expense,Food Delivery,283.86,Late night snack order
+TXN0237,2025-05-01,7,5,Expense,Cab & Auto,377.6,Ola cab booking
+TXN0244,2025-05-01,1,4,Expense,Course Fees,976.8,Certification module fee
+TXN0258,2025-05-01,6,1,Expense,Clothing,1807.12,Casual apparel purchase
+TXN0224,2025-05-02,6,5,Expense,Clothing,1707.13,Casual apparel purchase
+TXN0245,2025-05-02,8,1,Expense,Internet & Mobile,1010.75,Fiber broadband bill
+TXN0211,2025-05-03,8,1,Expense,Rent & Maintenance,5837.24,Monthly PG / flat rent
+TXN0259,2025-05-03,3,4,Expense,Food Delivery,268.07,Swiggy dinner order
+TXN0208,2025-05-04,11,4,Income,Monthly Stipend,40364.99,Monthly internship stipend / allowance
+TXN0238,2025-05-04,7,1,Expense,Metro & Bus,171.01,City metro commute
+TXN0236,2025-05-05,3,2,Expense,Restaurants,451.07,Campus canteen & cafe
+TXN0248,2025-05-06,3,3,Expense,Groceries,510.39,Local supermarket groceries
+TXN0241,2025-05-07,2,1,Expense,Weekend Outings,752.31,Day trip outing expenses
+TXN0246,2025-05-07,2,3,Expense,Movies & Events,693.97,College fest concert pass
+TXN0232,2025-05-08,3,3,Expense,Restaurants,1094.0,Dinner with friends
+TXN0251,2025-05-08,3,2,Expense,Restaurants,560.41,Weekend family meal
+TXN0219,2025-05-09,3,1,Expense,Food Delivery,400.03,Swiggy dinner order
+TXN0222,2025-05-09,3,2,Expense,Groceries,469.75,Local supermarket groceries
+TXN0233,2025-05-09,3,1,Expense,Food Delivery,679.3,Swiggy dinner order
+TXN0234,2025-05-09,7,1,Expense,Cab & Auto,492.49,Ola cab booking
+TXN0253,2025-05-09,6,3,Expense,Personal Care,313.51,Skincare essentials
+TXN0220,2025-05-10,1,1,Expense,Online Subscriptions,696.75,Cloud & learning subscription
+TXN0242,2025-05-10,8,1,Expense,Electricity,951.5,Prepaid meter recharge
+TXN0218,2025-05-11,1,2,Expense,Online Subscriptions,843.25,Coding platform monthly plan
+TXN0239,2025-05-12,7,1,Expense,Cab & Auto,131.08,Ola cab booking
+TXN0209,2025-05-13,10,1,Income,Data & Tutoring Gig,6127.94,Freelance analytics / peer tutoring payout
+TXN0217,2025-05-13,4,2,Expense,Pharmacy,585.26,Medicines and vitamins
+TXN0230,2025-05-15,1,1,Expense,Books & Supplies,378.51,Notebooks and stationery
+TXN0235,2025-05-15,3,2,Expense,Restaurants,542.51,Weekend family meal
+TXN0252,2025-05-15,6,1,Expense,Home Essentials,845.27,Hostel room organizer
+TXN0257,2025-05-15,7,1,Expense,Cab & Auto,493.57,Auto rickshaw commute
+TXN0214,2025-05-17,6,1,Expense,Personal Care,720.54,Skincare essentials
+TXN0223,2025-05-17,4,5,Expense,Pharmacy,461.51,First-aid pharmacy purchase
+TXN0225,2025-05-17,7,4,Expense,Cab & Auto,119.52,Uber ride to station
+TXN0231,2025-05-18,3,1,Expense,Restaurants,1114.75,Dinner with friends
+TXN0229,2025-05-20,2,1,Expense,Weekend Outings,742.93,Friends bowling & cafe
+TXN0247,2025-05-20,7,3,Expense,Metro & Bus,79.45,Metro smart card recharge
+TXN0213,2025-05-23,4,2,Expense,Pharmacy,577.49,Medicines and vitamins
+TXN0216,2025-05-24,2,1,Expense,Gaming & Hobbies,509.48,Hobby art supplies
+TXN0221,2025-05-24,3,2,Expense,Restaurants,1114.81,Dinner with friends
+TXN0254,2025-05-24,8,1,Expense,Internet & Mobile,739.61,Fiber broadband bill
+TXN0212,2025-05-25,7,1,Expense,Metro & Bus,67.42,Daily college bus pass
+TXN0256,2025-05-25,3,4,Expense,Coffee & Snacks,182.8,Evening tea and snacks
+TXN0227,2025-05-26,6,1,Expense,Personal Care,533.0,Skincare essentials
+TXN0226,2025-05-27,6,1,Expense,Personal Care,712.2,Haircut and salon
+TXN0243,2025-05-27,3,1,Expense,Groceries,791.22,Monthly pantry restock
+TXN0255,2025-05-27,3,1,Expense,Food Delivery,518.33,Swiggy dinner order
+TXN0210,2025-05-29,9,1,Income,UPI Cashback & Merit,2187.73,Cashback / merit reward credit
+TXN0228,2025-05-30,4,3,Expense,Fitness & Wellness,898.16,Yoga mat & wellness
+TXN0240,2025-05-30,2,1,Expense,Weekend Outings,1042.68,Friends bowling & cafe
+TXN0250,2025-05-30,7,1,Expense,Fuel,1276.82,Fuel station top-up
+TXN0215,2025-05-31,1,4,Expense,Course Fees,804.34,Certification module fee
+TXN0249,2025-05-31,7,1,Expense,Vehicle Maintenance,409.77,Tire puncture repair
+TXN0260,2025-06-01,11,4,Income,Monthly Stipend,37984.17,Monthly internship stipend / allowance
+TXN0263,2025-06-02,4,2,Expense,Pharmacy,187.66,Medicines and vitamins
+TXN0265,2025-06-02,5,5,Expense,Gifts & Donations,532.99,Birthday gift for friend
+TXN0262,2025-06-03,8,1,Expense,Rent & Maintenance,6333.02,Monthly PG / flat rent
+TXN0276,2025-06-03,3,3,Expense,Restaurants,825.79,Dinner with friends
+TXN0283,2025-06-03,3,1,Expense,Restaurants,1092.59,Dinner with friends
+TXN0292,2025-06-03,8,2,Expense,Electricity,1452.05,Prepaid meter recharge
+TXN0299,2025-06-03,7,1,Expense,Vehicle Maintenance,789.78,Bike servicing and oil change
+TXN0264,2025-06-04,3,1,Expense,Coffee & Snacks,203.31,Bakery snacks
+TXN0274,2025-06-04,8,1,Expense,Water & Gas,596.1,Monthly water utility
+TXN0287,2025-06-06,3,3,Expense,Groceries,1343.11,Fresh vegetables and dairy
+TXN0293,2025-06-06,7,1,Expense,Cab & Auto,135.88,Ola cab booking
+TXN0294,2025-06-06,3,4,Expense,Groceries,1361.52,Local supermarket groceries
+TXN0279,2025-06-07,3,5,Expense,Restaurants,761.69,Campus canteen & cafe
+TXN0289,2025-06-07,7,5,Expense,Cab & Auto,124.72,Uber ride to station
+TXN0302,2025-06-08,3,2,Expense,Food Delivery,636.22,Zomato lunch delivery
+TXN0308,2025-06-09,7,1,Expense,Cab & Auto,289.03,Ola cab booking
+TXN0272,2025-06-10,3,3,Expense,Food Delivery,227.32,Swiggy dinner order
+TXN0271,2025-06-11,6,1,Expense,Personal Care,548.66,Skincare essentials
+TXN0301,2025-06-11,5,1,Expense,Gifts & Donations,258.31,Birthday gift for friend
+TXN0296,2025-06-12,3,4,Expense,Restaurants,809.31,Campus canteen & cafe
+TXN0300,2025-06-12,3,5,Expense,Coffee & Snacks,101.55,Cafe coffee break
+TXN0304,2025-06-13,3,5,Expense,Groceries,564.0,Fresh vegetables and dairy
+TXN0305,2025-06-13,7,1,Expense,Fuel,863.45,Two-wheeler petrol refill
+TXN0269,2025-06-14,6,2,Expense,Personal Care,401.11,Skincare essentials
+TXN0277,2025-06-14,8,3,Expense,Electricity,1361.31,Monthly electricity bill
+TXN0286,2025-06-14,7,1,Expense,Cab & Auto,197.87,Auto rickshaw commute
+TXN0297,2025-06-14,5,1,Expense,Bank Charges,170.73,ATM & SMS alert fee
+TXN0261,2025-06-15,10,4,Income,Data & Tutoring Gig,5644.22,Freelance analytics / peer tutoring payout
+TXN0281,2025-06-16,7,2,Expense,Metro & Bus,185.97,Daily college bus pass
+TXN0284,2025-06-16,8,2,Expense,Electricity,1433.1,Monthly electricity bill
+TXN0290,2025-06-17,5,4,Expense,Gifts & Donations,770.52,Birthday gift for friend
+TXN0295,2025-06-19,1,5,Expense,Course Fees,2067.46,Technical workshop registration
+TXN0303,2025-06-20,3,5,Expense,Restaurants,879.26,Weekend family meal
+TXN0298,2025-06-22,7,3,Expense,Cab & Auto,146.8,Auto rickshaw commute
+TXN0273,2025-06-23,7,1,Expense,Metro & Bus,141.28,City metro commute
+TXN0309,2025-06-23,7,1,Expense,Cab & Auto,137.4,Uber ride to station
+TXN0270,2025-06-24,4,1,Expense,Fitness & Wellness,604.47,Gym monthly membership
+TXN0285,2025-06-24,3,1,Expense,Restaurants,645.43,Campus canteen & cafe
+TXN0266,2025-06-25,6,1,Expense,Home Essentials,369.9,Bedding purchase
+TXN0267,2025-06-25,7,2,Expense,Vehicle Maintenance,604.59,Bike servicing and oil change
+TXN0306,2025-06-25,1,3,Expense,Online Subscriptions,559.86,Cloud & learning subscription
+TXN0307,2025-06-25,3,1,Expense,Coffee & Snacks,95.7,Evening tea and snacks
+TXN0278,2025-06-26,3,1,Expense,Coffee & Snacks,130.88,Cafe coffee break
+TXN0275,2025-06-28,4,1,Expense,Pharmacy,702.06,First-aid pharmacy purchase
+TXN0280,2025-06-28,5,4,Expense,Emergency Misc,305.7,Unplanned repair expense
+TXN0291,2025-06-28,3,1,Expense,Coffee & Snacks,219.12,Evening tea and snacks
+TXN0282,2025-06-29,5,1,Expense,Travel & Misc,485.99,Outstation train ticket
+TXN0268,2025-06-30,3,4,Expense,Food Delivery,276.6,Swiggy dinner order
+TXN0288,2025-06-30,5,2,Expense,Gifts & Donations,728.3,Festival family gift
+TXN0339,2025-07-02,3,1,Expense,Food Delivery,584.97,Swiggy dinner order
+TXN0347,2025-07-02,3,1,Expense,Food Delivery,571.45,Zomato lunch delivery
+TXN0313,2025-07-03,8,1,Expense,Rent & Maintenance,6269.05,Monthly PG / flat rent
+TXN0322,2025-07-03,7,3,Expense,Fuel,1060.59,Two-wheeler petrol refill
+TXN0310,2025-07-04,11,4,Income,Monthly Stipend,36279.58,Monthly internship stipend / allowance
+TXN0330,2025-07-04,3,5,Expense,Restaurants,1102.4,Weekend family meal
+TXN0352,2025-07-04,3,2,Expense,Food Delivery,432.64,Late night snack order
+TXN0333,2025-07-06,3,1,Expense,Groceries,1345.24,Local supermarket groceries
+TXN0344,2025-07-06,7,4,Expense,Metro & Bus,183.29,Daily college bus pass
+TXN0319,2025-07-07,3,3,Expense,Food Delivery,621.41,Swiggy dinner order
+TXN0326,2025-07-08,2,2,Expense,Gaming & Hobbies,488.72,Indoor sports & gaming
+TXN0336,2025-07-08,3,1,Expense,Coffee & Snacks,110.27,Bakery snacks
+TXN0321,2025-07-09,3,3,Expense,Groceries,914.26,Local supermarket groceries
+TXN0325,2025-07-09,3,1,Expense,Food Delivery,331.48,Late night snack order
+TXN0335,2025-07-09,4,3,Expense,Pharmacy,546.96,Medicines and vitamins
+TXN0357,2025-07-09,2,4,Expense,Streaming Apps,589.99,Music streaming plan
+TXN0358,2025-07-10,2,2,Expense,Streaming Apps,421.86,Music streaming plan
+TXN0366,2025-07-11,6,4,Expense,Clothing,2348.84,College formal wear
+TXN0340,2025-07-13,2,6,Expense,Streaming Apps,233.98,Music streaming plan
+TXN0341,2025-07-13,7,2,Expense,Fuel,960.14,Two-wheeler petrol refill
+TXN0353,2025-07-13,2,3,Expense,Gaming & Hobbies,332.97,Indoor sports & gaming
+TXN0361,2025-07-13,4,1,Expense,Pharmacy,592.31,First-aid pharmacy purchase
+TXN0312,2025-07-14,10,1,Income,Data & Tutoring Gig,3861.98,Freelance analytics / peer tutoring payout
+TXN0314,2025-07-14,6,1,Expense,Home Essentials,775.34,Kitchen utensils & storage
+TXN0323,2025-07-14,8,1,Expense,Electricity,978.85,Monthly electricity bill
+TXN0337,2025-07-14,3,1,Expense,Restaurants,1028.69,Weekend family meal
+TXN0365,2025-07-14,1,3,Expense,Books & Supplies,863.81,Data analytics textbook
+TXN0324,2025-07-15,7,1,Expense,Metro & Bus,175.32,Metro smart card recharge
+TXN0356,2025-07-15,5,4,Expense,Gifts & Donations,541.65,Birthday gift for friend
+TXN0329,2025-07-16,7,3,Expense,Cab & Auto,336.39,Ola cab booking
+TXN0360,2025-07-16,3,1,Expense,Food Delivery,612.55,Late night snack order
+TXN0351,2025-07-17,2,1,Expense,Weekend Outings,979.43,Friends bowling & cafe
+TXN0332,2025-07-19,4,1,Expense,Pharmacy,470.91,Medicines and vitamins
+TXN0315,2025-07-21,1,1,Expense,Exam & Workshop,602.37,College seminar pass
+TXN0320,2025-07-22,3,1,Expense,Food Delivery,419.2,Zomato lunch delivery
+TXN0354,2025-07-22,6,5,Expense,Clothing,2021.18,Casual apparel purchase
+TXN0311,2025-07-23,10,1,Income,Data & Tutoring Gig,6314.03,Freelance analytics / peer tutoring payout
+TXN0343,2025-07-23,2,1,Expense,Movies & Events,514.99,Weekend movie ticket
+TXN0355,2025-07-23,4,2,Expense,Fitness & Wellness,578.83,Yoga mat & wellness
+TXN0364,2025-07-23,6,1,Expense,Electronics,1911.94,USB-C accessories & cables
+TXN0317,2025-07-24,3,3,Expense,Groceries,996.97,Local supermarket groceries
+TXN0328,2025-07-25,7,1,Expense,Metro & Bus,42.84,Daily college bus pass
+TXN0345,2025-07-25,3,1,Expense,Groceries,595.11,Local supermarket groceries
+TXN0350,2025-07-25,4,4,Expense,Diagnostics,869.16,Annual blood test panel
+TXN0363,2025-07-25,3,5,Expense,Groceries,349.36,Fresh vegetables and dairy
+TXN0316,2025-07-26,7,1,Expense,Fuel,786.72,Fuel station top-up
+TXN0334,2025-07-26,1,3,Expense,Books & Supplies,315.11,Lab printouts & binding
+TXN0338,2025-07-26,3,5,Expense,Groceries,936.86,Monthly pantry restock
+TXN0359,2025-07-26,3,2,Expense,Groceries,1088.87,Fresh vegetables and dairy
+TXN0327,2025-07-27,5,4,Expense,Travel & Misc,820.64,Courier and parcel charges
+TXN0349,2025-07-27,3,1,Expense,Food Delivery,559.98,Swiggy dinner order
+TXN0362,2025-07-27,2,1,Expense,Gaming & Hobbies,313.87,Indoor sports & gaming
+TXN0318,2025-07-28,3,1,Expense,Groceries,1352.53,Local supermarket groceries
+TXN0331,2025-07-28,8,1,Expense,Electricity,1021.74,Prepaid meter recharge
+TXN0348,2025-07-29,8,1,Expense,Water & Gas,317.89,Monthly water utility
+TXN0367,2025-07-29,3,1,Expense,Groceries,548.71,Local supermarket groceries
+TXN0346,2025-07-30,7,1,Expense,Metro & Bus,192.4,Metro smart card recharge
+TXN0342,2025-07-31,7,1,Expense,Cab & Auto,488.57,Ola cab booking
+TXN0368,2025-08-01,11,4,Income,Monthly Stipend,36392.17,Monthly internship stipend / allowance
+TXN0411,2025-08-01,3,1,Expense,Coffee & Snacks,199.29,Cafe coffee break
+TXN0416,2025-08-01,2,1,Expense,Movies & Events,431.08,College fest concert pass
+TXN0378,2025-08-02,1,1,Expense,Books & Supplies,524.07,Notebooks and stationery
+TXN0371,2025-08-03,8,1,Expense,Rent & Maintenance,6183.08,Monthly PG / flat rent
+TXN0405,2025-08-03,3,3,Expense,Food Delivery,386.97,Swiggy dinner order
+TXN0408,2025-08-03,5,2,Expense,Travel & Misc,236.27,Courier and parcel charges
+TXN0385,2025-08-04,3,1,Expense,Food Delivery,257.14,Late night snack order
+TXN0389,2025-08-04,6,2,Expense,Home Essentials,1091.44,Kitchen utensils & storage
+TXN0397,2025-08-04,6,2,Expense,Clothing,2120.27,Casual apparel purchase
+TXN0387,2025-08-05,3,4,Expense,Coffee & Snacks,155.04,Bakery snacks
+TXN0395,2025-08-06,3,1,Expense,Restaurants,817.36,Dinner with friends
+TXN0400,2025-08-07,3,5,Expense,Restaurants,983.07,Campus canteen & cafe
+TXN0419,2025-08-07,3,1,Expense,Groceries,470.97,Fresh vegetables and dairy
+TXN0417,2025-08-08,8,1,Expense,Electricity,1600.62,Prepaid meter recharge
+TXN0370,2025-08-09,10,1,Income,Data & Tutoring Gig,6981.44,Freelance analytics / peer tutoring payout
+TXN0418,2025-08-09,8,2,Expense,Electricity,748.72,Monthly electricity bill
+TXN0369,2025-08-10,10,1,Income,Data & Tutoring Gig,4295.25,Freelance analytics / peer tutoring payout
+TXN0386,2025-08-10,6,3,Expense,Clothing,1736.89,Seasonal footwear shopping
+TXN0415,2025-08-10,3,1,Expense,Restaurants,609.54,Dinner with friends
+TXN0376,2025-08-11,3,2,Expense,Food Delivery,324.92,Zomato lunch delivery
+TXN0377,2025-08-11,6,2,Expense,Personal Care,239.7,Haircut and salon
+TXN0388,2025-08-11,5,1,Expense,Gifts & Donations,443.78,Birthday gift for friend
+TXN0399,2025-08-11,3,1,Expense,Groceries,1296.22,Fresh vegetables and dairy
+TXN0384,2025-08-12,3,3,Expense,Groceries,786.5,Monthly pantry restock
+TXN0390,2025-08-12,8,3,Expense,Water & Gas,307.66,Monthly water utility
+TXN0402,2025-08-12,3,1,Expense,Food Delivery,535.7,Swiggy dinner order
+TXN0373,2025-08-14,3,1,Expense,Restaurants,532.88,Dinner with friends
+TXN0391,2025-08-14,3,4,Expense,Food Delivery,672.81,Late night snack order
+TXN0375,2025-08-15,2,4,Expense,Streaming Apps,246.48,Music streaming plan
+TXN0398,2025-08-15,7,4,Expense,Cab & Auto,139.44,Ola cab booking
+TXN0421,2025-08-15,1,1,Expense,Books & Supplies,190.61,Data analytics textbook
+TXN0382,2025-08-16,3,1,Expense,Food Delivery,420.8,Late night snack order
+TXN0409,2025-08-16,6,3,Expense,Personal Care,497.39,Toiletries and grooming
+TXN0380,2025-08-17,6,2,Expense,Electronics,1749.53,Earphones replacement
+TXN0394,2025-08-17,3,1,Expense,Groceries,523.81,Monthly pantry restock
+TXN0403,2025-08-17,1,3,Expense,Online Subscriptions,764.99,E-book pass
+TXN0406,2025-08-17,4,5,Expense,Pharmacy,705.63,Medicines and vitamins
+TXN0410,2025-08-17,3,1,Expense,Restaurants,1103.51,Campus canteen & cafe
+TXN0412,2025-08-17,3,1,Expense,Food Delivery,651.28,Late night snack order
+TXN0383,2025-08-19,7,1,Expense,Vehicle Maintenance,660.46,Bike servicing and oil change
+TXN0381,2025-08-20,4,3,Expense,Doctor Consultation,640.76,Dental checkup consultation
+TXN0392,2025-08-20,2,2,Expense,Movies & Events,422.14,College fest concert pass
+TXN0414,2025-08-20,4,1,Expense,Pharmacy,556.54,First-aid pharmacy purchase
+TXN0374,2025-08-21,8,1,Expense,Electricity,1320.35,Prepaid meter recharge
+TXN0372,2025-08-22,6,1,Expense,Electronics,1680.33,Earphones replacement
+TXN0393,2025-08-22,7,1,Expense,Cab & Auto,277.41,Ola cab booking
+TXN0396,2025-08-22,3,1,Expense,Restaurants,546.78,Dinner with friends
+TXN0404,2025-08-22,3,1,Expense,Food Delivery,481.7,Swiggy dinner order
+TXN0420,2025-08-22,6,1,Expense,Clothing,609.28,Seasonal footwear shopping
+TXN0407,2025-08-23,5,4,Expense,Gifts & Donations,815.16,Festival family gift
+TXN0379,2025-08-24,3,3,Expense,Food Delivery,551.45,Swiggy dinner order
+TXN0401,2025-08-24,7,1,Expense,Metro & Bus,125.9,Daily college bus pass
+TXN0413,2025-08-25,8,2,Expense,Electricity,1494.31,Monthly electricity bill
+TXN0422,2025-08-27,7,2,Expense,Fuel,708.95,Fuel station top-up
+TXN0423,2025-08-27,3,1,Expense,Food Delivery,352.42,Zomato lunch delivery
+TXN0424,2025-08-31,2,3,Expense,Gaming & Hobbies,193.81,Hobby art supplies
+TXN0430,2025-09-01,7,5,Expense,Fuel,657.71,Two-wheeler petrol refill
+TXN0432,2025-09-01,7,1,Expense,Metro & Bus,116.26,City metro commute
+TXN0455,2025-09-01,8,5,Expense,Electricity,1618.26,Prepaid meter recharge
+TXN0472,2025-09-01,7,3,Expense,Metro & Bus,141.16,Metro smart card recharge
+TXN0429,2025-09-02,8,1,Expense,Rent & Maintenance,5809.74,Monthly PG / flat rent
+TXN0453,2025-09-02,7,1,Expense,Metro & Bus,130.45,Daily college bus pass
+TXN0474,2025-09-02,2,2,Expense,Weekend Outings,1084.77,Friends bowling & cafe
+TXN0442,2025-09-03,3,1,Expense,Food Delivery,187.06,Late night snack order
+TXN0448,2025-09-03,2,1,Expense,Weekend Outings,591.44,Day trip outing expenses
+TXN0480,2025-09-03,7,1,Expense,Cab & Auto,288.82,Auto rickshaw commute
+TXN0441,2025-09-04,5,1,Expense,Gifts & Donations,347.03,Festival family gift
+TXN0460,2025-09-04,4,3,Expense,Pharmacy,323.66,First-aid pharmacy purchase
+TXN0465,2025-09-04,3,2,Expense,Groceries,1026.03,Fresh vegetables and dairy
+TXN0425,2025-09-05,11,4,Income,Monthly Stipend,40331.56,Monthly internship stipend / allowance
+TXN0440,2025-09-05,2,3,Expense,Gaming & Hobbies,556.05,Hobby art supplies
+TXN0482,2025-09-05,7,1,Expense,Metro & Bus,103.38,Metro smart card recharge
+TXN0428,2025-09-06,9,1,Income,UPI Cashback & Merit,972.13,Cashback / merit reward credit
+TXN0452,2025-09-06,7,4,Expense,Cab & Auto,470.56,Auto rickshaw commute
+TXN0458,2025-09-06,2,1,Expense,Movies & Events,596.65,College fest concert pass
+TXN0468,2025-09-06,7,1,Expense,Metro & Bus,109.47,Metro smart card recharge
+TXN0477,2025-09-06,2,3,Expense,Movies & Events,404.16,College fest concert pass
+TXN0445,2025-09-07,3,3,Expense,Groceries,347.22,Local supermarket groceries
+TXN0449,2025-09-09,5,1,Expense,Bank Charges,73.32,Annual card maintenance fee
+TXN0470,2025-09-09,7,4,Expense,Cab & Auto,506.14,Uber ride to station
+TXN0434,2025-09-10,3,5,Expense,Coffee & Snacks,134.08,Cafe coffee break
+TXN0463,2025-09-10,4,1,Expense,Fitness & Wellness,554.57,Gym monthly membership
+TXN0443,2025-09-11,3,1,Expense,Groceries,579.47,Local supermarket groceries
+TXN0436,2025-09-12,1,1,Expense,Books & Supplies,699.61,Data analytics textbook
+TXN0459,2025-09-12,7,5,Expense,Metro & Bus,159.33,Metro smart card recharge
+TXN0435,2025-09-13,3,1,Expense,Food Delivery,195.53,Zomato lunch delivery
+TXN0438,2025-09-13,6,1,Expense,Clothing,2215.17,Seasonal footwear shopping
+TXN0444,2025-09-13,3,1,Expense,Groceries,728.91,Fresh vegetables and dairy
+TXN0466,2025-09-13,3,1,Expense,Coffee & Snacks,202.22,Bakery snacks
+TXN0426,2025-09-14,10,1,Income,Data & Tutoring Gig,9074.98,Freelance analytics / peer tutoring payout
+TXN0447,2025-09-15,2,1,Expense,Weekend Outings,1062.96,Day trip outing expenses
+TXN0467,2025-09-15,3,1,Expense,Food Delivery,448.59,Swiggy dinner order
+TXN0475,2025-09-15,3,1,Expense,Coffee & Snacks,183.2,Cafe coffee break
+TXN0450,2025-09-16,2,1,Expense,Weekend Outings,850.12,Day trip outing expenses
+TXN0456,2025-09-17,8,3,Expense,Electricity,1152.78,Monthly electricity bill
+TXN0473,2025-09-18,7,2,Expense,Fuel,1175.89,Fuel station top-up
+TXN0454,2025-09-19,7,1,Expense,Metro & Bus,103.35,Daily college bus pass
+TXN0481,2025-09-19,7,1,Expense,Cab & Auto,478.23,Ola cab booking
+TXN0437,2025-09-20,3,4,Expense,Restaurants,732.51,Campus canteen & cafe
+TXN0451,2025-09-20,3,1,Expense,Food Delivery,201.23,Zomato lunch delivery
+TXN0439,2025-09-21,7,1,Expense,Metro & Bus,82.92,City metro commute
+TXN0469,2025-09-21,6,3,Expense,Personal Care,363.78,Skincare essentials
+TXN0476,2025-09-21,3,4,Expense,Restaurants,478.23,Dinner with friends
+TXN0478,2025-09-21,6,3,Expense,Clothing,1103.38,Casual apparel purchase
+TXN0431,2025-09-22,7,1,Expense,Metro & Bus,49.31,City metro commute
+TXN0433,2025-09-22,5,1,Expense,Gifts & Donations,613.55,Festival family gift
+TXN0461,2025-09-22,7,1,Expense,Metro & Bus,58.75,City metro commute
+TXN0427,2025-09-24,10,4,Income,Data & Tutoring Gig,6169.63,Freelance analytics / peer tutoring payout
+TXN0446,2025-09-24,5,1,Expense,Emergency Misc,517.83,Unplanned repair expense
+TXN0464,2025-09-26,7,3,Expense,Metro & Bus,201.71,Metro smart card recharge
+TXN0483,2025-09-26,2,1,Expense,Streaming Apps,562.66,OTT monthly subscription
+TXN0462,2025-09-28,8,1,Expense,Electricity,1568.48,Monthly electricity bill
+TXN0457,2025-09-29,6,2,Expense,Clothing,2269.76,Casual apparel purchase
+TXN0471,2025-09-30,2,5,Expense,Movies & Events,490.33,College fest concert pass
+TXN0479,2025-09-30,3,3,Expense,Groceries,1107.85,Monthly pantry restock
+TXN0484,2025-10-01,11,4,Income,Monthly Stipend,36441.53,Monthly internship stipend / allowance
+TXN0533,2025-10-01,3,2,Expense,Food Delivery,258.06,Zomato lunch delivery
+TXN0494,2025-10-02,7,2,Expense,Fuel,981.95,Fuel station top-up
+TXN0511,2025-10-02,7,2,Expense,Cab & Auto,349.93,Uber ride to station
+TXN0535,2025-10-02,3,1,Expense,Restaurants,1644.31,Campus canteen & cafe
+TXN0490,2025-10-03,2,1,Expense,Movies & Events,892.27,College fest concert pass
+TXN0507,2025-10-03,1,3,Expense,Online Subscriptions,753.41,E-book pass
+TXN0541,2025-10-03,7,1,Expense,Vehicle Maintenance,1060.53,Tire puncture repair
+TXN0487,2025-10-04,8,1,Expense,Rent & Maintenance,6148.26,Monthly PG / flat rent
+TXN0510,2025-10-05,3,2,Expense,Food Delivery,555.31,Swiggy dinner order
+TXN0517,2025-10-05,3,1,Expense,Food Delivery,860.73,Late night snack order
+TXN0525,2025-10-05,3,1,Expense,Food Delivery,379.59,Zomato lunch delivery
+TXN0506,2025-10-07,2,3,Expense,Movies & Events,1039.07,Weekend movie ticket
+TXN0486,2025-10-08,9,1,Income,UPI Cashback & Merit,1271.3,Cashback / merit reward credit
+TXN0498,2025-10-08,3,3,Expense,Groceries,489.76,Local supermarket groceries
+TXN0501,2025-10-08,3,2,Expense,Groceries,1213.97,Local supermarket groceries
+TXN0505,2025-10-08,6,1,Expense,Clothing,3000.63,Casual apparel purchase
+TXN0518,2025-10-08,3,1,Expense,Food Delivery,775.98,Late night snack order
+TXN0495,2025-10-09,7,1,Expense,Metro & Bus,133.86,Daily college bus pass
+TXN0496,2025-10-11,3,1,Expense,Groceries,942.81,Monthly pantry restock
+TXN0539,2025-10-11,3,3,Expense,Food Delivery,503.16,Zomato lunch delivery
+TXN0488,2025-10-12,8,2,Expense,Electricity,1049.81,Monthly electricity bill
+TXN0520,2025-10-13,3,1,Expense,Coffee & Snacks,300.82,Bakery snacks
+TXN0524,2025-10-14,3,3,Expense,Groceries,754.18,Fresh vegetables and dairy
+TXN0530,2025-10-14,3,1,Expense,Groceries,1174.47,Local supermarket groceries
+TXN0493,2025-10-16,7,3,Expense,Vehicle Maintenance,420.1,Tire puncture repair
+TXN0532,2025-10-16,1,2,Expense,Exam & Workshop,520.96,College seminar pass
+TXN0485,2025-10-17,10,4,Income,Data & Tutoring Gig,9416.18,Freelance analytics / peer tutoring payout
+TXN0503,2025-10-18,3,2,Expense,Food Delivery,852.68,Late night snack order
+TXN0521,2025-10-18,3,1,Expense,Restaurants,1008.01,Campus canteen & cafe
+TXN0526,2025-10-18,7,1,Expense,Cab & Auto,484.0,Ola cab booking
+TXN0536,2025-10-18,2,2,Expense,Weekend Outings,1055.71,Friends bowling & cafe
+TXN0509,2025-10-19,1,5,Expense,Online Subscriptions,752.67,Coding platform monthly plan
+TXN0513,2025-10-19,3,4,Expense,Groceries,1174.26,Fresh vegetables and dairy
+TXN0528,2025-10-20,1,2,Expense,Books & Supplies,917.73,Data analytics textbook
+TXN0543,2025-10-20,3,4,Expense,Restaurants,819.31,Weekend family meal
+TXN0542,2025-10-21,7,1,Expense,Fuel,380.0,Two-wheeler petrol refill
+TXN0514,2025-10-22,3,3,Expense,Food Delivery,383.95,Late night snack order
+TXN0522,2025-10-22,5,1,Expense,Emergency Misc,365.72,Unplanned repair expense
+TXN0534,2025-10-22,2,1,Expense,Streaming Apps,555.42,OTT monthly subscription
+TXN0537,2025-10-22,8,1,Expense,Electricity,1572.49,Monthly electricity bill
+TXN0508,2025-10-23,6,5,Expense,Clothing,2428.74,Casual apparel purchase
+TXN0512,2025-10-23,1,1,Expense,Course Fees,1593.43,Certification module fee
+TXN0500,2025-10-24,7,5,Expense,Metro & Bus,147.13,City metro commute
+TXN0519,2025-10-24,2,5,Expense,Movies & Events,796.56,Weekend movie ticket
+TXN0502,2025-10-25,2,1,Expense,Gaming & Hobbies,897.04,Hobby art supplies
+TXN0529,2025-10-25,7,1,Expense,Metro & Bus,131.75,Metro smart card recharge
+TXN0515,2025-10-26,6,1,Expense,Personal Care,474.9,Haircut and salon
+TXN0538,2025-10-26,3,1,Expense,Groceries,427.95,Monthly pantry restock
+TXN0544,2025-10-26,7,1,Expense,Fuel,607.58,Two-wheeler petrol refill
+TXN0489,2025-10-27,7,1,Expense,Cab & Auto,138.35,Ola cab booking
+TXN0491,2025-10-27,8,1,Expense,Electricity,624.94,Prepaid meter recharge
+TXN0492,2025-10-27,3,3,Expense,Food Delivery,518.92,Late night snack order
+TXN0516,2025-10-27,2,1,Expense,Streaming Apps,415.41,Music streaming plan
+TXN0497,2025-10-28,6,4,Expense,Clothing,2420.4,Casual apparel purchase
+TXN0540,2025-10-28,1,4,Expense,Books & Supplies,407.45,Notebooks and stationery
+TXN0527,2025-10-29,4,2,Expense,Fitness & Wellness,760.34,Yoga mat & wellness
+TXN0523,2025-10-30,4,1,Expense,Doctor Consultation,703.27,Dental checkup consultation
+TXN0499,2025-10-31,3,2,Expense,Restaurants,461.61,Campus canteen & cafe
+TXN0504,2025-10-31,7,1,Expense,Cab & Auto,309.72,Uber ride to station
+TXN0531,2025-10-31,3,2,Expense,Food Delivery,431.61,Swiggy dinner order
+TXN0545,2025-11-01,11,4,Income,Monthly Stipend,40734.87,Monthly internship stipend / allowance
+TXN0564,2025-11-01,7,4,Expense,Fuel,1024.08,Two-wheeler petrol refill
+TXN0585,2025-11-01,2,4,Expense,Movies & Events,428.24,Weekend movie ticket
+TXN0548,2025-11-02,8,1,Expense,Rent & Maintenance,6136.22,Monthly PG / flat rent
+TXN0553,2025-11-03,2,1,Expense,Weekend Outings,1405.51,Day trip outing expenses
+TXN0582,2025-11-03,2,2,Expense,Gaming & Hobbies,930.46,Hobby art supplies
+TXN0589,2025-11-04,3,1,Expense,Restaurants,1312.43,Dinner with friends
+TXN0599,2025-11-04,7,1,Expense,Cab & Auto,110.41,Auto rickshaw commute
+TXN0603,2025-11-04,3,5,Expense,Food Delivery,514.86,Zomato lunch delivery
+TXN0561,2025-11-05,1,1,Expense,Books & Supplies,573.58,Lab printouts & binding
+TXN0550,2025-11-06,8,1,Expense,Internet & Mobile,659.49,Fiber broadband bill
+TXN0562,2025-11-06,8,3,Expense,Water & Gas,596.19,Cooking gas cylinder refill
+TXN0591,2025-11-06,3,1,Expense,Food Delivery,267.74,Late night snack order
+TXN0601,2025-11-06,4,5,Expense,Pharmacy,199.92,Medicines and vitamins
+TXN0558,2025-11-07,7,1,Expense,Cab & Auto,348.62,Uber ride to station
+TXN0568,2025-11-08,7,3,Expense,Cab & Auto,178.85,Ola cab booking
+TXN0577,2025-11-09,1,3,Expense,Course Fees,2087.85,Certification module fee
+TXN0584,2025-11-09,3,1,Expense,Food Delivery,316.16,Swiggy dinner order
+TXN0594,2025-11-09,2,2,Expense,Streaming Apps,646.95,Music streaming plan
+TXN0555,2025-11-10,6,1,Expense,Clothing,1277.34,College formal wear
+TXN0557,2025-11-10,3,1,Expense,Food Delivery,546.0,Zomato lunch delivery
+TXN0600,2025-11-10,6,1,Expense,Clothing,2065.19,Casual apparel purchase
+TXN0606,2025-11-10,6,1,Expense,Electronics,2250.18,USB-C accessories & cables
+TXN0583,2025-11-11,7,1,Expense,Cab & Auto,425.86,Ola cab booking
+TXN0590,2025-11-11,7,2,Expense,Fuel,999.65,Fuel station top-up
+TXN0592,2025-11-12,7,1,Expense,Metro & Bus,77.7,Daily college bus pass
+TXN0574,2025-11-13,8,4,Expense,Electricity,1526.18,Prepaid meter recharge
+TXN0575,2025-11-14,1,4,Expense,Online Subscriptions,614.06,Coding platform monthly plan
+TXN0572,2025-11-15,3,1,Expense,Restaurants,831.27,Weekend family meal
+TXN0579,2025-11-15,7,1,Expense,Metro & Bus,64.34,Metro smart card recharge
+TXN0586,2025-11-15,1,1,Expense,Books & Supplies,201.79,Notebooks and stationery
+TXN0567,2025-11-16,5,3,Expense,Gifts & Donations,654.06,Festival family gift
+TXN0556,2025-11-17,7,4,Expense,Metro & Bus,128.49,City metro commute
+TXN0581,2025-11-17,6,1,Expense,Home Essentials,738.1,Bedding purchase
+TXN0570,2025-11-18,6,1,Expense,Clothing,1390.33,Seasonal footwear shopping
+TXN0576,2025-11-18,3,1,Expense,Food Delivery,285.42,Late night snack order
+TXN0578,2025-11-19,8,2,Expense,Electricity,1391.8,Monthly electricity bill
+TXN0593,2025-11-19,3,1,Expense,Restaurants,851.63,Campus canteen & cafe
+TXN0605,2025-11-19,3,1,Expense,Coffee & Snacks,221.61,Bakery snacks
+TXN0559,2025-11-20,2,4,Expense,Weekend Outings,818.95,Day trip outing expenses
+TXN0604,2025-11-21,3,5,Expense,Coffee & Snacks,174.28,Cafe coffee break
+TXN0551,2025-11-22,3,3,Expense,Restaurants,623.61,Weekend family meal
+TXN0602,2025-11-22,6,5,Expense,Personal Care,979.64,Toiletries and grooming
+TXN0580,2025-11-23,6,2,Expense,Personal Care,379.91,Haircut and salon
+TXN0587,2025-11-23,6,2,Expense,Personal Care,930.28,Toiletries and grooming
+TXN0597,2025-11-23,6,1,Expense,Home Essentials,332.48,Kitchen utensils & storage
+TXN0560,2025-11-24,3,1,Expense,Food Delivery,425.91,Late night snack order
+TXN0607,2025-11-24,8,1,Expense,Electricity,1344.31,Prepaid meter recharge
+TXN0552,2025-11-25,6,3,Expense,Home Essentials,628.48,Bedding purchase
+TXN0565,2025-11-25,3,1,Expense,Groceries,1338.78,Monthly pantry restock
+TXN0563,2025-11-26,3,1,Expense,Food Delivery,812.28,Late night snack order
+TXN0596,2025-11-26,3,1,Expense,Groceries,1013.81,Local supermarket groceries
+TXN0569,2025-11-27,3,1,Expense,Food Delivery,826.92,Swiggy dinner order
+TXN0598,2025-11-27,3,1,Expense,Groceries,591.31,Local supermarket groceries
+TXN0547,2025-11-28,10,1,Income,Data & Tutoring Gig,4870.02,Freelance analytics / peer tutoring payout
+TXN0554,2025-11-28,2,1,Expense,Weekend Outings,948.45,No description provided
+TXN0588,2025-11-28,3,1,Expense,Coffee & Snacks,325.17,Bakery snacks
+TXN0546,2025-11-29,10,1,Income,Data & Tutoring Gig,8764.86,Freelance analytics / peer tutoring payout
+TXN0566,2025-11-29,3,1,Expense,Groceries,1649.22,Local supermarket groceries
+TXN0573,2025-11-29,3,3,Expense,Food Delivery,259.34,Swiggy dinner order
+TXN0549,2025-11-30,3,1,Expense,Groceries,766.42,Local supermarket groceries
+TXN0571,2025-11-30,6,4,Expense,Electronics,2682.32,USB-C accessories & cables
+TXN0595,2025-11-30,7,1,Expense,Fuel,785.0,Two-wheeler petrol refill
+TXN0614,2025-12-01,7,4,Expense,Metro & Bus,183.7,City metro commute
+TXN0630,2025-12-01,3,1,Expense,Groceries,1248.45,Fresh vegetables and dairy
+TXN0635,2025-12-01,8,2,Expense,Electricity,1280.87,Prepaid meter recharge
+TXN0657,2025-12-02,5,2,Expense,Emergency Misc,275.52,Unplanned repair expense
+TXN0610,2025-12-03,8,1,Expense,Rent & Maintenance,6218.37,Monthly PG / flat rent
+TXN0640,2025-12-03,4,1,Expense,Pharmacy,504.9,First-aid pharmacy purchase
+TXN0652,2025-12-03,2,1,Expense,Weekend Outings,370.0,Day trip outing expenses
+TXN0653,2025-12-03,3,3,Expense,Groceries,1395.7,Local supermarket groceries
+TXN0629,2025-12-04,7,1,Expense,Fuel,800.53,Fuel station top-up
+TXN0608,2025-12-05,11,4,Income,Monthly Stipend,39707.79,Monthly internship stipend / allowance
+TXN0618,2025-12-05,6,1,Expense,Clothing,1074.41,Seasonal footwear shopping
+TXN0638,2025-12-05,7,1,Expense,Cab & Auto,184.6,Ola cab booking
+TXN0654,2025-12-05,6,1,Expense,Electronics,2407.22,Computer mouse & pad
+TXN0637,2025-12-06,6,1,Expense,Personal Care,304.24,Haircut and salon
+TXN0620,2025-12-07,2,4,Expense,Weekend Outings,944.8,Day trip outing expenses
+TXN0619,2025-12-09,7,1,Expense,Cab & Auto,162.55,Ola cab booking
+TXN0625,2025-12-09,8,1,Expense,Internet & Mobile,521.43,Mobile 5G prepaid recharge
+TXN0632,2025-12-10,1,2,Expense,Online Subscriptions,301.99,Cloud & learning subscription
+TXN0641,2025-12-10,3,3,Expense,Groceries,1032.06,Monthly pantry restock
+TXN0609,2025-12-11,10,1,Income,Data & Tutoring Gig,7038.74,Freelance analytics / peer tutoring payout
+TXN0616,2025-12-11,3,4,Expense,Groceries,332.75,Local supermarket groceries
+TXN0626,2025-12-11,2,3,Expense,Weekend Outings,417.46,Friends bowling & cafe
+TXN0631,2025-12-12,2,5,Expense,Movies & Events,379.95,Weekend movie ticket
+TXN0643,2025-12-13,8,1,Expense,Water & Gas,585.61,Monthly water utility
+TXN0627,2025-12-14,3,1,Expense,Coffee & Snacks,204.79,Bakery snacks
+TXN0633,2025-12-14,7,3,Expense,Vehicle Maintenance,911.78,Bike servicing and oil change
+TXN0646,2025-12-14,1,5,Expense,Books & Supplies,677.75,Data analytics textbook
+TXN0615,2025-12-15,3,1,Expense,Restaurants,423.51,Weekend family meal
+TXN0639,2025-12-17,3,4,Expense,Coffee & Snacks,215.0,Bakery snacks
+TXN0658,2025-12-17,1,2,Expense,Books & Supplies,325.19,Data analytics textbook
+TXN0659,2025-12-18,5,2,Expense,Bank Charges,227.69,Annual card maintenance fee
+TXN0628,2025-12-19,1,1,Expense,Exam & Workshop,336.98,Hackathon entry fee
+TXN0647,2025-12-19,3,6,Expense,Groceries,1088.06,Fresh vegetables and dairy
+TXN0644,2025-12-20,3,1,Expense,Groceries,741.5,Local supermarket groceries
+TXN0650,2025-12-20,3,5,Expense,Food Delivery,244.44,Late night snack order
+TXN0634,2025-12-22,5,1,Expense,Travel & Misc,642.62,Courier and parcel charges
+TXN0645,2025-12-22,5,2,Expense,Gifts & Donations,968.32,Festival family gift
+TXN0651,2025-12-22,7,3,Expense,Fuel,443.4,Two-wheeler petrol refill
+TXN0611,2025-12-23,6,2,Expense,Clothing,1591.8,College formal wear
+TXN0621,2025-12-23,6,1,Expense,Clothing,734.09,Seasonal footwear shopping
+TXN0617,2025-12-24,2,1,Expense,Gaming & Hobbies,242.47,Hobby art supplies
+TXN0642,2025-12-24,3,4,Expense,Groceries,809.9,Fresh vegetables and dairy
+TXN0649,2025-12-25,3,1,Expense,Food Delivery,345.63,Zomato lunch delivery
+TXN0656,2025-12-25,3,1,Expense,Groceries,381.47,Monthly pantry restock
+TXN0648,2025-12-26,6,1,Expense,Clothing,1795.66,Casual apparel purchase
+TXN0655,2025-12-26,3,1,Expense,Food Delivery,356.93,Swiggy dinner order
+TXN0624,2025-12-27,7,1,Expense,Cab & Auto,196.14,Ola cab booking
+TXN0636,2025-12-27,7,1,Expense,Cab & Auto,172.18,Auto rickshaw commute
+TXN0612,2025-12-29,7,1,Expense,Metro & Bus,55.46,Metro smart card recharge
+TXN0622,2025-12-29,3,2,Expense,Groceries,912.8,Local supermarket groceries
+TXN0623,2025-12-29,2,2,Expense,Weekend Outings,592.4,Day trip outing expenses
+TXN0613,2025-12-31,5,1,Expense,Gifts & Donations,855.6,Birthday gift for friend

@@ -1,0 +1,675 @@
+transaction_id,transaction_date,transaction_type,category,subcategory,amount_inr,payment_method,description,month
+TXN0609,2025-12-11,Income,Freelance & Bonus,Data & Tutoring Gig,7038.74,UPI,Freelance analytics / peer tutoring payout,2025-12
+TXN0303,2025-06-20,Expense,Food & Dining,Restaurants,879.26,Cash,Weekend family meal,2025-06
+TXN0622,2025-12-29,Expense,Food & Dining,Groceries,912.8,Debit Card,Local supermarket groceries,2025-12
+TXN0549,2025-11-30,Expense,Food & Dining,Groceries,766.42,UPI,Local supermarket groceries,2025-11
+TXN0376,2025-08-11,Expense,Food & Dining,Food Delivery,324.92,Debit Card,Zomato lunch delivery,2025-08
+TXN0055,2025-02-05,Income,Salary & Stipend,Monthly Stipend,36366.07,Net Banking,Monthly internship stipend / allowance,2025-02
+TXN0644,2025-12-20,Expense,Food & Dining,Groceries,741.5,UPI,Local supermarket groceries,2025-12
+TXN0258,2025-05-01,Expense,Shopping,Clothing,1807.12,UPI,Casual apparel purchase,2025-05
+TXN0488,2025-10-12,Expense,Utilities,Electricity,1049.81,Debit Card,Monthly electricity bill,2025-10
+TXN0642,2025-12-24,Expense,Food & Dining,Groceries,809.9,Net Banking,Fresh vegetables and dairy,2025-12
+TXN0056,2025-02-10,Income,Freelance & Bonus,Data & Tutoring Gig,4377.04,UPI,Freelance analytics / peer tutoring payout,2025-02
+TXN0638,2025-12-05,Expense,Transportation,Cab & Auto,184.6,UPI,Ola cab booking,2025-12
+TXN0479,2025-09-30,Expense,Food & Dining,Groceries,1107.85,Credit Card,Monthly pantry restock,2025-09
+TXN0078,2025-02-23,Expense,Shopping,Home Essentials,325.37,UPI,Hostel room organizer,2025-02
+TXN0236,2025-05-05,Expense,FOOD & DINING,Restaurants,451.07,Debit Card,Campus canteen & cafe,2025-05
+TXN0278,2025-06-26,Expense,Food & Dining,Coffee & Snacks,130.88,UPI,Cafe coffee break,2025-06
+TXN0305,2025-06-13,Expense,Transportation,Fuel,863.45,UPI,Two-wheeler petrol refill,2025-06
+TXN0315,2025-07-21,Expense,Education,Exam & Workshop,602.37,UPI,College seminar pass,2025-07
+TXN0091,2025-02-09,Expense,Shopping,Home Essentials,429.93,UPI,Bedding purchase,2025-02
+TXN0621,2025-12-23,Expense,Shopping,Clothing,734.09,UPI,Seasonal footwear shopping,2025-12
+TXN0193,2025-04-03,Expense,Food & Dining,Food Delivery,456.45,UPI,Late night snack order,2025-04
+TXN0221,2025-05-24,Expense,Food & Dining,Restaurants,1114.81,Debit Card,Dinner with friends,2025-05
+TXN0481,2025-09-19,Expense,Transportation,Cab & Auto,478.23,UPI,Ola cab booking,2025-09
+TXN0146,2025-03-24,Expense,Shopping,Clothing,2209.44,UPI,Seasonal footwear shopping,2025-03
+TXN0165,2025-04-19,Expense,Food & Dining,Restaurants,1109.83,UPI,Dinner with friends,2025-04
+TXN0119,2025-03-29,Expense,Food & Dining,Groceries,635.42,UPI,Monthly pantry restock,2025-03
+TXN0662,2025-09-05,Expense,Transportation,Cab & Auto,-1200.0,Credit Card,Negative charge error,2025-09
+TXN0518,2025-10-08,Expense,Food & Dining,Food Delivery,775.98,UPI,Late night snack order,2025-10
+TXN0275,2025-06-28,Expense,Healthcare,Pharmacy,702.06,UPI,First-aid pharmacy purchase,2025-06
+TXN0577,2025-11-09,Expense,Education,Course Fees,2087.85,Credit Card,Certification module fee,2025-11
+TXN0627,2025-12-14,Expense,Food & Dining,Coffee & Snacks,204.79,UPI,Bakery snacks,2025-12
+TXN0082,2025-02-11,Expense,Entertainment,Weekend Outings,1143.8,UPI,Day trip outing expenses,2025-02
+TXN0322,2025-07-03,Expense,Transportation,Fuel,1060.59,Credit Card,Two-wheeler petrol refill,2025-07
+TXN0558,2025-11-07,Expense,Transportation,Cab & Auto,348.62,UPI,Uber ride to station,2025-11
+TXN0110,2025-03-02,Expense,Utilities,Rent & Maintenance,5833.34,UPI,Monthly PG / flat rent,2025-03
+TXN0285,2025-06-24,Expense,Food & Dining,Restaurants,645.43,UPI,Campus canteen & cafe,2025-06
+TXN0064,12/02/2025,Expense,Food & Dining,Restaurants,330.4,UPI,Weekend family meal,2025-02
+TXN0102,2025-02-27,Expense,Transportation,Cab & Auto,199.23,UPI,Uber ride to station,2025-02
+TXN0663,2025-08-14,Expense,Utilities,Electricity,,Net Banking,Missing bill amount,2025-08
+TXN0077,2025-02-26,Expense,Transportation,Cab & Auto,423.21,UPI,Ola cab booking,2025-02
+TXN0583,2025-11-11,Expense,Transportation,Cab & Auto,425.86,UPI,Ola cab booking,2025-11
+TXN0011,2025-01-30,Expense,Transportation,Metro & Bus,160.57,Credit Card,Daily college bus pass,2025-01
+TXN0491,2025-10-27,Expense,Utilities,Electricity,624.94,UPI,Prepaid meter recharge,2025-10
+TXN0261,2025-06-15,Income,Freelance & Bonus,Data & Tutoring Gig,5644.22,Net Banking,Freelance analytics / peer tutoring payout,2025-06
+TXN0587,2025-11-23,Expense,Shopping,Personal Care,930.28,Debit Card,Toiletries and grooming,2025-11
+TXN0260,2025-06-01,Income,Salary & Stipend,Monthly Stipend,37984.17,Net Banking,Monthly internship stipend / allowance,2025-06
+TXN0032,2025-01-26,Expense,Healthcare,Doctor Consultation,610.42,UPI,General physician visit,2025-01
+TXN0581,2025-11-17,Expense,Shopping,Home Essentials,738.1,UPI,Bedding purchase,2025-11
+TXN0488,2025-10-12,Expense,Utilities,Electricity,1049.81,Debit Card,Monthly electricity bill,2025-10
+TXN0353,2025-07-13,Expense,Entertainment,Gaming & Hobbies,332.97,Credit Card,Indoor sports & gaming,2025-07
+TXN0266,2025-06-25,Expense,Shopping,Home Essentials,369.9,UPI,Bedding purchase,2025-06
+TXN0611,2025-12-23,Expense,Shopping,Clothing,1591.8,Debit Card,College formal wear,2025-12
+TXN0519,2025-10-24,Expense,Entertainment,Movies & Events,796.56,Cash,Weekend movie ticket,2025-10
+TXN0530,2025-10-14,Expense,Food & Dining,Groceries,1174.47,UPI,Local supermarket groceries,2025-10
+TXN0300,2025-06-12,Expense,Food & Dining,Coffee & Snacks,101.55,Cash,Cafe coffee break,2025-06
+TXN0538,2025-10-26,Expense,Food & Dining,Groceries,427.95,UPI,Monthly pantry restock,2025-10
+TXN0003,2025-01-20,Income,  freelance & bonus ,Data & Tutoring Gig,8066.84,UPI,Freelance analytics / peer tutoring payout,2025-01
+TXN0212,2025-05-25,Expense,Transportation,Metro & Bus,67.42,UPI,Daily college bus pass,2025-05
+TXN0133,2025-03-15,Expense,Miscellaneous,Travel & Misc,751.45,UPI,Outstation train ticket,2025-03
+TXN0575,2025-11-14,Expense,Education,Online Subscriptions,614.06,Net Banking,Coding platform monthly plan,2025-11
+TXN0073,2025-02-18,Expense,Food & Dining,Food Delivery,227.55,,Late night snack order,2025-02
+TXN0182,2025-04-22,Expense,Entertainment,Weekend Outings,412.06,Net Banking,Day trip outing expenses,2025-04
+TXN0134,2025-03-18,Expense,Entertainment,Gaming & Hobbies,690.0,UPI,Indoor sports & gaming,2025-03
+TXN0397,2025-08-04,Expense,Shopping,Clothing,2120.27,Debit Card,Casual apparel purchase,2025-08
+TXN0329,2025-07-16,Expense,Transportation,Cab & Auto,336.39,Credit Card,Ola cab booking,2025-07
+TXN0394,2025-08-17,Expense,Food & Dining,Groceries,523.81,UPI,Monthly pantry restock,2025-08
+TXN0079,2025-02-06,Expense,Education,Online Subscriptions,763.59,UPI,E-book pass,2025-02
+TXN0235,2025-05-15,Expense,Food & Dining,Restaurants,542.51,Debit Card,Weekend family meal,2025-05
+TXN0559,2025-11-20,Expense,Entertainment,Weekend Outings,818.95,Net Banking,Day trip outing expenses,2025-11
+TXN0121,2025-03-20,Expense,Education,Online Subscriptions,756.74,UPI,E-book pass,2025-03
+TXN0200,2025-04-08,Expense,Food & Dining,Groceries,1335.22,Net Banking,Local supermarket groceries,2025-04
+TXN0292,2025-06-03,Expense,Utilities,Electricity,1452.05,Debit Card,Prepaid meter recharge,2025-06
+TXN0061,2025-02-28,Expense,Education,Online Subscriptions,489.79,Net Banking,Coding platform monthly plan,2025-02
+TXN0351,2025-07-17,Expense,Entertainment,Weekend Outings,979.43,UPI,Friends bowling & cafe,2025-07
+TXN0031,2025-01-09,Expense,Transportation,Fuel,428.59,UPI,Two-wheeler petrol refill,2025-01
+TXN0070,2025-02-22,Expense,Healthcare,Fitness & Wellness,662.59,UPI,Gym monthly membership,2025-02
+TXN0156,2025-03-13,Expense,Transportation,Metro & Bus,60.17,Net Banking,Metro smart card recharge,2025-03
+TXN0210,2025-05-29,Income,Cashback & Rewards,UPI Cashback & Merit,2187.73,UPI,Cashback / merit reward credit,2025-05
+TXN0045,2025-01-29,Expense,Education,Books & Supplies,569.87,Debit Card,Lab printouts & binding,2025-01
+TXN0071,2025-02-16,Expense,Utilities,Internet & Mobile,801.2,Debit Card,Mobile 5G prepaid recharge,2025-02
+TXN0480,2025-09-03,Expense,Transportation,Cab & Auto,288.82,UPI,Auto rickshaw commute,2025-09
+TXN0249,2025-05-31,Expense,Transportation,Vehicle Maintenance,409.77,UPI,Tire puncture repair,2025-05
+TXN0330,2025-07-04,Expense,Food & Dining,Restaurants,1102.4,Cash,Weekend family meal,2025-07
+TXN0463,2025-09-10,Expense,Healthcare,Fitness & Wellness,554.57,UPI,Gym monthly membership,2025-09
+TXN0533,2025-10-01,Expense,Food & Dining,Food Delivery,258.06,Debit Card,Zomato lunch delivery,2025-10
+TXN0357,2025-07-09,Expense,Entertainment,Streaming Apps,589.99,Net Banking,Music streaming plan,2025-07
+TXN0183,2025-04-26,Expense,Entertainment,Movies & Events,348.77,Credit Card,Weekend movie ticket,2025-04
+TXN0287,2025-06-06,Expense,Food & Dining,Groceries,1343.11,Credit Card,Fresh vegetables and dairy,2025-06
+TXN0066,2025-02-24,Expense,Education,Course Fees,931.65,UPI,Technical workshop registration,2025-02
+TXN0382,2025-08-16,Expense,Food & Dining,Food Delivery,420.8,UPI,Late night snack order,2025-08
+TXN0050,2025-01-23,Expense,Miscellaneous,Travel & Misc,851.78,UPI,Courier and parcel charges,2025-01
+TXN0159,2025-04-03,Expense,Utilities,Rent & Maintenance,5956.21,UPI,Monthly PG / flat rent,2025-04
+TXN0307,2025-06-25,Expense,Food & Dining,Coffee & Snacks,95.7,UPI,Evening tea and snacks,2025-06
+TXN0040,2025-01-11,Expense,Transportation,Metro & Bus,178.96,UPI,Daily college bus pass,2025-01
+TXN0149,2025-03-28,Expense,Food & Dining,Food Delivery,575.99,Credit Card,Zomato lunch delivery,2025-03
+TXN0646,2025-12-14,Expense,Education,Books & Supplies,677.75,Cash,Data analytics textbook,2025-12
+TXN0007,2025-01-06,Expense,Food & Dining,Restaurants,892.71,UPI,Weekend family meal,2025-01
+TXN0232,2025-05-08,Expense,Food & Dining,Restaurants,1094.0,Credit Card,Dinner with friends,2025-05
+TXN0538,2025-10-26,Expense,Food & Dining,Groceries,427.95,UPI,Monthly pantry restock,2025-10
+TXN0214,2025-05-17,Expense,Shopping,Personal Care,720.54,UPI,Skincare essentials,2025-05
+TXN0633,2025-12-14,Expense,Transportation,Vehicle Maintenance,911.78,Credit Card,Bike servicing and oil change,2025-12
+TXN0136,2025-03-24,Expense,Utilities,Internet & Mobile,799.44,UPI,Mobile 5G prepaid recharge,2025-03
+TXN0336,2025-07-08,Expense,Food & Dining,Coffee & Snacks,110.27,UPI,Bakery snacks,2025-07
+TXN0164,2025-04-18,Expense,Shopping,Home Essentials,224.17,Net Banking,Kitchen utensils & storage,2025-04
+TXN0311,2025-07-23,Income,Freelance & Bonus,Data & Tutoring Gig,6314.03,UPI,Freelance analytics / peer tutoring payout,2025-07
+TXN0087,2025-02-22,Expense,Miscellaneous,Emergency Misc,370.22,UPI,Unplanned repair expense,2025-02
+TXN0177,2025-04-23,Expense,Miscellaneous,Travel & Misc,550.5,UPI,Outstation train ticket,2025-04
+TXN0368,2025-08-01,Income,Salary & Stipend,Monthly Stipend,36392.17,Net Banking,Monthly internship stipend / allowance,2025-08
+TXN0596,2025-11-26,Expense,Food & Dining,Groceries,1013.81,UPI,Local supermarket groceries,2025-11
+TXN0628,2025-12-19,Expense,Education,Exam & Workshop,336.98,UPI,Hackathon entry fee,2025-12
+TXN0540,2025-10-28,Expense,Education,Books & Supplies,407.45,Net Banking,Notebooks and stationery,2025-10
+TXN0166,2025-04-28,Expense,Transportation,Cab & Auto,513.71,UPI,Ola cab booking,2025-04
+TXN0042,2025-01-24,Expense,Food & Dining,Restaurants,428.69,Debit Card,Dinner with friends,2025-01
+TXN0484,2025-10-01,Income,Salary & Stipend,Monthly Stipend,36441.53,Net Banking,Monthly internship stipend / allowance,2025-10
+TXN0109,2025-03-06,Income,Cashback & Rewards,UPI Cashback & Merit,1907.69,UPI,Cashback / merit reward credit,2025-03
+TXN0552,2025-11-25,Expense,Shopping,Home Essentials,628.48,Credit Card,Bedding purchase,2025-11
+TXN0057,2025-02-14,Income,Freelance & Bonus,Data & Tutoring Gig,4363.23,,Freelance analytics / peer tutoring payout,2025-02
+TXN0209,2025-05-13,Income,Freelance & Bonus,Data & Tutoring Gig,6127.94,UPI,Freelance analytics / peer tutoring payout,2025-05
+TXN0458,2025-09-06,Expense,Entertainment,Movies & Events,596.65,UPI,College fest concert pass,2025-09
+TXN0391,2025-08-14,Expense,Food & Dining,Food Delivery,672.81,Net Banking,Late night snack order,2025-08
+TXN0137,2025-03-08,Expense,Shopping,Home Essentials,223.96,UPI,Hostel room organizer,2025-03
+TXN0228,2025-05-30,Expense,Healthcare,Fitness & Wellness,898.16,Credit Card,Yoga mat & wellness,2025-05
+TXN0487,2025-10-04,Expense,Utilities,Rent & Maintenance,6148.26,UPI,Monthly PG / flat rent,2025-10
+TXN0132,2025-03-04,Expense,Food & Dining,Restaurants,755.01,Cash,Weekend family meal,2025-03
+TXN0025,2025-01-04,Expense,  food & dining ,Groceries,1294.81,UPI,Fresh vegetables and dairy,2025-01
+TXN0539,2025-10-11,Expense,Food & Dining,Food Delivery,503.16,Credit Card,Zomato lunch delivery,2025-10
+TXN0364,2025-07-23,Expense,Shopping,Electronics,1911.94,UPI,USB-C accessories & cables,2025-07
+TXN0211,2025-05-03,Expense,Utilities,Rent & Maintenance,5837.24,UPI,Monthly PG / flat rent,2025-05
+TXN0604,2025-11-21,Expense,Food & Dining,Coffee & Snacks,174.28,Cash,Cafe coffee break,
+TXN0111,2025-03-09,Expense,Food & Dining,Groceries,659.0,Credit Card,Monthly pantry restock,2025-03
+TXN0083,2025-02-24,Expense,  transportation ,Vehicle Maintenance,874.21,UPI,Tire puncture repair,2025-02
+TXN0052,2025-01-29,Expense,Food & Dining,Food Delivery,483.01,Debit Card,Late night snack order,2025-01
+TXN0205,2025-04-14,Expense,Transportation,Cab & Auto,186.77,Cash,Auto rickshaw commute,2025-04
+TXN0543,2025-10-20,Expense,Food & Dining,Restaurants,819.31,Net Banking,Weekend family meal,2025-10
+TXN0426,2025-09-14,Income,Freelance & Bonus,Data & Tutoring Gig,9074.98,UPI,Freelance analytics / peer tutoring payout,2025-09
+TXN0248,2025-05-06,Expense,Food & Dining,Groceries,510.39,Credit Card,Local supermarket groceries,2025-05
+TXN0219,2025-05-09,Expense,Food & Dining,Food Delivery,400.03,UPI,Swiggy dinner order,2025-05
+TXN0019,2025-01-31,Expense,Education,Online Subscriptions,769.34,UPI,Coding platform monthly plan,2025-01
+TXN0545,2025-11-01,Income,Salary & Stipend,Monthly Stipend,40734.87,Net Banking,Monthly internship stipend / allowance,2025-11
+TXN0406,2025-08-17,Expense,Healthcare,Pharmacy,705.63,Cash,Medicines and vitamins,2025-08
+TXN0489,2025-10-27,Expense,Transportation,Cab & Auto,138.35,UPI,Ola cab booking,2025-10
+TXN0062,2025-02-25,Expense,Utilities,Electricity,790.57,UPI,Monthly electricity bill,2025-02
+TXN0297,2025-06-14,Expense,Miscellaneous,Bank Charges,170.73,UPI,ATM & SMS alert fee,2025-06
+TXN0358,2025-07-10,Expense,Entertainment,Streaming Apps,421.86,Debit Card,Music streaming plan,2025-07
+TXN0030,2025-01-10,Expense,Shopping,Clothing,1643.19,Cash,Casual apparel purchase,2025-01
+TXN0471,2025-09-30,Expense,Entertainment,Movies & Events,490.33,Cash,College fest concert pass,2025-09
+TXN0529,2025-10-25,Expense,Transportation,Metro & Bus,131.75,UPI,Metro smart card recharge,2025-10
+TXN0504,2025-10-31,Expense,Transportation,Cab & Auto,309.72,UPI,Uber ride to station,2025-10
+TXN0313,2025-07-03,Expense,Utilities,Rent & Maintenance,6269.05,UPI,Monthly PG / flat rent,2025-07
+TXN0528,2025-10-20,Expense,Education,Books & Supplies,917.73,Debit Card,Data analytics textbook,2025-10
+TXN0347,2025-07-02,Expense,Food & Dining,Food Delivery,571.45,UPI,Zomato lunch delivery,2025-07
+TXN0350,2025-07-25,Expense,Healthcare,Diagnostics,869.16,Net Banking,Annual blood test panel,2025-07
+TXN0478,2025-09-21,Expense,Shopping,Clothing,1103.38,Credit Card,Casual apparel purchase,2025-09
+TXN0445,2025-09-07,Expense,Food & Dining,Groceries,347.22,Credit Card,Local supermarket groceries,2025-09
+TXN0213,2025-05-23,Expense,Healthcare,Pharmacy,577.49,Debit Card,Medicines and vitamins,2025-05
+TXN0312,2025-07-14,Income,Freelance & Bonus,Data & Tutoring Gig,3861.98,UPI,Freelance analytics / peer tutoring payout,2025-07
+TXN0345,2025-07-25,Expense,Food & Dining,Groceries,595.11,UPI,Local supermarket groceries,2025-07
+TXN0605,2025-11-19,Expense,Food & Dining,Coffee & Snacks,221.61,UPI,Bakery snacks,2025-11
+TXN0637,2025-12-06,Expense,Shopping,Personal Care,304.24,UPI,Haircut and salon,2025-12
+TXN0216,2025-05-24,Expense,Entertainment,Gaming & Hobbies,509.48,UPI,Hobby art supplies,2025-05
+TXN0634,2025-12-22,Expense,Miscellaneous,Travel & Misc,642.62,UPI,Courier and parcel charges,2025-12
+TXN0632,2025-12-10,Expense,Education,Online Subscriptions,301.99,Debit Card,Cloud & learning subscription,2025-12
+TXN0591,2025-11-06,Expense,Food & Dining,Food Delivery,267.74,UPI,Late night snack order,2025-11
+TXN0412,2025-08-17,Expense,Food & Dining,Food Delivery,651.28,UPI,Late night snack order,2025-08
+TXN0328,2025-07-25,Expense,Transportation,Metro & Bus,42.84,UPI,Daily college bus pass,2025-07
+TXN0447,2025-09-15,Expense,Entertainment,Weekend Outings,1062.96,UPI,Day trip outing expenses,2025-09
+TXN0515,2025-10-26,Expense,Shopping,Personal Care,474.9,UPI,Haircut and salon,2025-10
+TXN0105,2025-02-15,Expense,Entertainment,Streaming Apps,343.14,UPI,Music streaming plan,2025-02
+TXN0115,2025-03-20,Expense,Food & Dining,Groceries,887.1, upi  ,Monthly pantry restock,2025-03
+TXN0606,2025-11-10,Expense,Shopping,Electronics,2250.18,UPI,USB-C accessories & cables,2025-11
+TXN0175,2025-04-18,Expense,Food & Dining,Coffee & Snacks,108.2,Debit Card,Evening tea and snacks,2025-04
+TXN0250,2025-05-30,Expense,Transportation,Fuel,1276.82,UPI,Fuel station top-up,2025-05
+TXN0251,2025-05-08,Expense,Food & Dining,Restaurants,560.41,Debit Card,Weekend family meal,2025-05
+TXN0008,2025-01-24,Expense,Miscellaneous,Emergency Misc,701.52,UPI,Urgent document attestation,2025-01
+TXN0090,2025-02-01,Expense,Healthcare,Diagnostics,484.35,UPI,Annual blood test panel,2025-02
+TXN0513,2025-10-19,Expense,Food & Dining,Groceries,1174.26,Net Banking,Fresh vegetables and dairy,2025-10
+TXN0361,2025-07-13,Expense,Healthcare,Pharmacy,592.31,UPI,First-aid pharmacy purchase,2025-07
+TXN0582,2025-11-03,Expense,Entertainment,Gaming & Hobbies,930.46,Debit Card,Hobby art supplies,2025-11
+TXN0354,2025-07-22,Expense,Shopping,Clothing,2021.18,Cash,Casual apparel purchase,2025-07
+TXN0437,2025-09-20,Expense,Food & Dining,Restaurants,732.51,Net Banking,Campus canteen & cafe,2025-09
+TXN0655,2025-12-26,Expense,Food & Dining,Food Delivery,356.93,UPI,Swiggy dinner order,2025-12
+TXN0141,2025-03-03,Expense,Food & Dining,Restaurants,1063.21,Cash,Campus canteen & cafe,2025-03
+TXN0555,2025-11-10,Expense,Shopping,Clothing,1277.34,UPI,College formal wear,2025-11
+TXN0044,2025-01-06,Expense,Transportation,Metro & Bus,42.51,UPI,Metro smart card recharge,2025-01
+TXN0043,2025-01-31,Expense,Utilities,Electricity,925.84,Cash,Prepaid meter recharge,
+TXN0074,2025-02-05,Expense,Healthcare,Pharmacy,724.09,Debit Card,First-aid pharmacy purchase,2025-02
+TXN0168,2025-04-13,Expense,Food & Dining,Groceries,352.22,UPI,Fresh vegetables and dairy,2025-04
+TXN0400,2025-08-07,Expense,Food & Dining,Restaurants,983.07,Cash,Campus canteen & cafe,2025-08
+TXN0589,2025-11-04,Expense,Food & Dining,Restaurants,1312.43,UPI,Dinner with friends,2025-11
+TXN0067,2025-02-20,Expense,Utilities,Electricity,1004.34,UPI,Prepaid meter recharge,2025-02
+TXN0012,2025-01-14,Expense,Education,Books & Supplies,820.84,UPI,Lab printouts & binding,2025-01
+TXN0334,2025-07-26,Expense,Education,Books & Supplies,315.11,Credit Card,Lab printouts & binding,2025-07
+TXN0550,2025-11-06,Expense,Utilities,Internet & Mobile,659.49,UPI,Fiber broadband bill,2025-11
+TXN0245,2025-05-02,Expense,Utilities,Internet & Mobile,1010.75,UPI,Fiber broadband bill,2025-05
+TXN0257,2025-05-15,Expense,Transportation,Cab & Auto,493.57,UPI,Auto rickshaw commute,2025-05
+TXN0409,2025-08-16,Expense,Shopping,Personal Care,497.39,Credit Card,Toiletries and grooming,2025-08
+TXN0660,2025-04-12,Expense,Food & Dining,Food Delivery,-450.0,UPI,Corrupted negative refund entry,2025-04
+TXN0279,2025-06-07,Expense,Food & Dining,Restaurants,761.69,Cash,Campus canteen & cafe,2025-06
+TXN0396,2025-08-22,Expense,Food & Dining,Restaurants,546.78,UPI,Dinner with friends,2025-08
+TXN0178,2025-04-24,Expense,Shopping,Personal Care,215.5,Net Banking,Skincare essentials,2025-04
+TXN0429,2025-09-02,Expense,Utilities,Rent & Maintenance,5809.74,UPI,Monthly PG / flat rent,2025-09
+TXN0418,2025-08-09,Expense,Utilities,Electricity,748.72,Debit Card,Monthly electricity bill,2025-08
+TXN0084,2025-02-14,Expense,Utilities,Internet & Mobile,459.96,Debit Card,Mobile 5G prepaid recharge,2025-02
+TXN0427,2025-09-24,Income,Freelance & Bonus,Data & Tutoring Gig,6169.63,Net Banking,Freelance analytics / peer tutoring payout,2025-09
+TXN0337,2025-07-14,Expense,Food & Dining,Restaurants,1028.69,UPI,Weekend family meal,2025-07
+TXN0433,2025-09-22,Expense,Miscellaneous,Gifts & Donations,613.55,UPI,Festival family gift,2025-09
+TXN0080,2025-02-23,Expense,Healthcare,Diagnostics,707.01,UPI,Annual blood test panel,2025-02
+TXN0024,2025-01-09,Expense,Food & Dining,Coffee & Snacks,207.96,UPI,Bakery snacks,2025-01
+TXN0016,2025-01-18,Expense,Shopping,Electronics,2195.48,Debit Card,Earphones replacement,2025-01
+TXN0362,2025-07-27,Expense,Entertainment,Gaming & Hobbies,313.87,UPI,Indoor sports & gaming,2025-07
+TXN0290,2025-06-17,Expense,Miscellaneous,Gifts & Donations,770.52,Net Banking,Birthday gift for friend,2025-06
+TXN0265,2025-06-02,Expense,Miscellaneous,Gifts & Donations,532.99,Cash,Birthday gift for friend,2025-06
+TXN0440,2025-09-05,Expense,Entertainment,Gaming & Hobbies,556.05,Credit Card,Hobby art supplies,2025-09
+TXN0301,2025-06-11,Expense,Miscellaneous,Gifts & Donations,258.31,UPI,Birthday gift for friend,2025-06
+TXN0276,2025-06-03,Expense,Food & Dining,Restaurants,825.79,Credit Card,Dinner with friends,2025-06
+TXN0138,2025-03-21,Expense,Food & Dining,Food Delivery,627.82,Debit Card,Swiggy dinner order,2025-03
+TXN0295,2025-06-19,Expense,Education,Course Fees,2067.46,Cash,Technical workshop registration,2025-06
+TXN0034,2025-01-21,Expense,Food & Dining,Food Delivery,234.29,UPI,Late night snack order,2025-01
+TXN0370,2025-08-09,Income,Freelance & Bonus,Data & Tutoring Gig,6981.44,UPI,Freelance analytics / peer tutoring payout,2025-08
+TXN0578,2025-11-19,Expense,Utilities,Electricity,1391.8,Debit Card,Monthly electricity bill,2025-11
+TXN0010,2025-01-25,Expense,Food & Dining,Food Delivery,414.78,UPI,Swiggy dinner order,2025-01
+TXN0023,2025-01-12,Expense,Food & Dining,Groceries,1358.85,Debit Card,Monthly pantry restock,2025-01
+TXN0291,2025-06-28,Expense,Food & Dining,Coffee & Snacks,219.12,UPI,Evening tea and snacks,2025-06
+TXN0222,2025-05-09,Expense,Food & Dining,Groceries,469.75,Debit Card,Local supermarket groceries,2025-05
+TXN0614,2025-12-01,Expense,Transportation,Metro & Bus,183.7,Net Banking,City metro commute,2025-12
+TXN0009,2025-01-29,Expense,Food & Dining,Groceries,1057.69,Cash,Monthly pantry restock,2025-01
+TXN0527,2025-10-29,Expense,Healthcare,Fitness & Wellness,760.34,Debit Card,Yoga mat & wellness,2025-10
+TXN0085,2025-02-13,Expense,Food & Dining,Food Delivery,592.7,UPI,Swiggy dinner order,2025-02
+TXN0319,2025-07-07,Expense,Food & Dining,Food Delivery,621.41,Credit Card,Swiggy dinner order,2025-07
+TXN0339,2025-07-02,Expense,Food & Dining,Food Delivery,584.97,UPI,Swiggy dinner order,2025-07
+TXN0496,11/10/2025,Expense,Food & Dining,Groceries,942.81,UPI,Monthly pantry restock,2025-10
+TXN0320,2025-07-22,Expense,Food & Dining,Food Delivery,419.2,UPI,Zomato lunch delivery,2025-07
+TXN0204,2025-04-01,Expense,Food & Dining,Coffee & Snacks,121.09,Debit Card,Evening tea and snacks,2025-04
+TXN0197,2025-04-29,Expense,Food & Dining,Coffee & Snacks,79.08,UPI,Evening tea and snacks,2025-04
+TXN0321,2025-07-09,Expense,Food & Dining,Groceries,914.26,Credit Card,Local supermarket groceries,2025-07
+TXN0094,2025-02-23,Expense,Shopping,Home Essentials,356.59,UPI,Bedding purchase,2025-02
+TXN0282,2025-06-29,Expense,Miscellaneous,Travel & Misc,485.99,UPI,Outstation train ticket,2025-06
+TXN0341,2025-07-13,Expense,Transportation,Fuel,960.14,Debit Card,Two-wheeler petrol refill,2025-07
+TXN0356,2025-07-15,Expense,Miscellaneous,Gifts & Donations,541.65,Net Banking,Birthday gift for friend,2025-07
+TXN0617,2025-12-24,Expense,Entertainment,Gaming & Hobbies,242.47,UPI,Hobby art supplies,2025-12
+TXN0029,2025-01-25,Expense,Food & Dining,Groceries,954.66,Cash,Local supermarket groceries,2025-01
+TXN0185,2025-04-12,Expense,Food & Dining,Food Delivery,470.49,UPI,Swiggy dinner order,2025-04
+TXN0544,2025-10-26,Expense,TRANSPORTATION,Fuel,607.58,UPI,Two-wheeler petrol refill,2025-10
+TXN0293,2025-06-06,Expense,Transportation,Cab & Auto,135.88,UPI,Ola cab booking,2025-06
+TXN0179,2025-04-12,Expense,Education,Books & Supplies,920.39,UPI,Lab printouts & binding,2025-04
+TXN0335,2025-07-09,Expense,Healthcare,Pharmacy,546.96,Credit Card,Medicines and vitamins,2025-07
+TXN0154,2025-03-15,Expense,Transportation,Metro & Bus,49.17,UPI,Daily college bus pass,2025-03
+TXN0076,2025-02-04,Expense,Food & Dining,Food Delivery,265.65,Debit Card,Zomato lunch delivery,2025-02
+TXN0516,2025-10-27,Expense,Entertainment,Streaming Apps,415.41,UPI,Music streaming plan,2025-10
+TXN0629,2025-12-04,Expense,Transportation,Fuel,800.53,UPI,Fuel station top-up,2025-12
+TXN0093,2025-02-20,Expense,Food & Dining,Groceries,454.92,Credit Card,Fresh vegetables and dairy,2025-02
+TXN0594,2025-11-09,Expense,Entertainment,Streaming Apps,646.95,Debit Card,Music streaming plan,2025-11
+TXN0069,2025-02-06,Expense,Transportation,Metro & Bus,108.3,UPI,City metro commute,2025-02
+TXN0342,2025-07-31,Expense,Transportation,Cab & Auto,488.57,UPI,Ola cab booking,2025-07
+TXN0449,2025-09-09,Expense,Miscellaneous,Bank Charges,73.32,UPI,Annual card maintenance fee,2025-09
+TXN0537,2025-10-22,Expense,Utilities,Electricity,1572.49,UPI,Monthly electricity bill,2025-10
+TXN0189,2025-04-09,Expense,Food & Dining,Groceries,883.77,UPI,Fresh vegetables and dairy,2025-04
+TXN0237,2025-05-01,Expense,Transportation,Cab & Auto,377.6,Cash,Ola cab booking,2025-05
+TXN0089,2025-02-24,Expense,Food & Dining,Groceries,474.46,UPI,Monthly pantry restock,2025-02
+TXN0570,2025-11-18,Expense,Shopping,Clothing,1390.33,UPI,Seasonal footwear shopping,2025-11
+TXN0118,2025-03-24,Expense,Transportation,Cab & Auto,171.78,UPI,Auto rickshaw commute,2025-03
+TXN0500,2025-10-24,Expense,Transportation,Metro & Bus,147.13,Cash,City metro commute,2025-10
+TXN0557,2025-11-10,Expense,Food & Dining,Food Delivery,546.0,UPI,Zomato lunch delivery,2025-11
+TXN0239,2025-05-12,Expense,Transportation,Cab & Auto,131.08,UPI,Ola cab booking,2025-05
+TXN0001,2025-01-01,Income,Salary & Stipend,Monthly Stipend,38413.83,Net Banking,Monthly internship stipend / allowance,2025-01
+TXN0233,2025-05-09,Expense,Food & Dining,Food Delivery,679.3,UPI,Swiggy dinner order,2025-05
+TXN0272,2025-06-10,Expense,Food & Dining,Food Delivery,227.32,Credit Card,Swiggy dinner order,2025-06
+TXN0448,2025-09-03,Expense,Entertainment,Weekend Outings,591.44,UPI,Day trip outing expenses,2025-09
+TXN0482,2025-09-05,Expense,Transportation,Metro & Bus,103.38,UPI,Metro smart card recharge,2025-09
+TXN0117,2025-03-31,Expense,Food & Dining,Food Delivery,376.29,UPI,Late night snack order,2025-03
+TXN0229,2025-05-20,Expense,Entertainment,Weekend Outings,742.93,UPI,Friends bowling & cafe,2025-05
+TXN0599,2025-11-04,Expense,Transportation,Cab & Auto,110.41,UPI,Auto rickshaw commute,2025-11
+TXN0649,2025-12-25,Expense,Food & Dining,Food Delivery,345.63,UPI,Zomato lunch delivery,2025-12
+TXN0593,2025-11-19,Expense,Food & Dining,Restaurants,851.63,UPI,Campus canteen & cafe,2025-11
+TXN0145,2025-03-15,Expense,Shopping,Clothing,1327.71,Cash,College formal wear,2025-03
+TXN0363,2025-07-25,Expense,Food & Dining,Groceries,349.36,Cash,Fresh vegetables and dairy,2025-07
+TXN0355,2025-07-23,Expense,Healthcare,Fitness & Wellness,578.83,Debit Card,Yoga mat & wellness,2025-07
+TXN0610,2025-12-03,Expense,Utilities,Rent & Maintenance,6218.37,UPI,Monthly PG / flat rent,2025-12
+TXN0523,2025-10-30,Expense,Healthcare,Doctor Consultation,703.27,UPI,Dental checkup consultation,2025-10
+TXN0269,2025-06-14,Expense,Shopping,Personal Care,401.11,Debit Card,Skincare essentials,2025-06
+TXN0438,2025-09-13,Expense,Shopping,Clothing,2215.17,UPI,Seasonal footwear shopping,2025-09
+TXN0047,2025-01-31,Expense,Food & Dining,Coffee & Snacks,135.54,UPI,Evening tea and snacks,2025-01
+TXN0262,2025-06-03,Expense,Utilities,Rent & Maintenance,6333.02,UPI,Monthly PG / flat rent,2025-06
+TXN0196,2025-04-12,Expense,Transportation,Fuel,1083.74,UPI,Fuel station top-up,2025-04
+TXN0666,invalid-date,Expense,Education,Books & Supplies,650.0,Debit Card,Corrupted date string,2025-07
+TXN0564,2025-11-01,Expense,Transportation,Fuel,1024.08,Net Banking,Two-wheeler petrol refill,2025-11
+TXN0108,2025-03-20,Income,Freelance & Bonus,Data & Tutoring Gig,8524.29,Net Banking,Freelance analytics / peer tutoring payout,2025-03
+TXN0435,2025-09-13,Expense,Food & Dining,Food Delivery,195.53,UPI,Zomato lunch delivery,2025-09
+TXN0498,2025-10-08,Expense,Food & Dining,Groceries,489.76,Credit Card,Local supermarket groceries,2025-10
+TXN0658,2025-12-17,Expense,Education,Books & Supplies,325.19,Debit Card,Data analytics textbook,2025-12
+TXN0101,2025-02-22,Expense,Food & Dining,Food Delivery,393.95,Debit Card,Zomato lunch delivery,2025-02
+TXN0333,2025-07-06,Expense,Food & Dining,Groceries,1345.24,UPI,Local supermarket groceries,2025-07
+TXN0603,2025-11-04,Expense,Food & Dining,Food Delivery,514.86,Cash,Zomato lunch delivery,2025-11
+TXN0381,2025-08-20,Expense,Healthcare,Doctor Consultation,640.76,Credit Card,Dental checkup consultation,2025-08
+TXN0180,2025-04-06,Expense,Utilities,Water & Gas,311.22,UPI,Monthly water utility,2025-04
+TXN0332,2025-07-19,Expense,Healthcare,Pharmacy,470.91,UPI,Medicines and vitamins,2025-07
+TXN0150,2025-03-14,Expense,Transportation,Vehicle Maintenance,839.68,Credit Card,Tire puncture repair,2025-03
+TXN0125,2025-03-13,Expense,Healthcare,Doctor Consultation,447.63,UPI,General physician visit,2025-03
+TXN0536,2025-10-18,Expense,Entertainment,Weekend Outings,1055.71,Debit Card,Friends bowling & cafe,2025-10
+TXN0584,2025-11-09,Expense,Food & Dining,Food Delivery,316.16,UPI,Swiggy dinner order,2025-11
+TXN0186,2025-04-19,Expense,Healthcare,Doctor Consultation,458.21,UPI,General physician visit,2025-04
+TXN0580,2025-11-23,Expense,Shopping,Personal Care,379.91,Debit Card,Haircut and salon,2025-11
+TXN0524,2025-10-14,Expense,Food & Dining,Groceries,754.18,Credit Card,Fresh vegetables and dairy,2025-10
+TXN0166,2025-04-28,Expense,Transportation,Cab & Auto,513.71,UPI,Ola cab booking,2025-04
+TXN0327,2025-07-27,Expense,Miscellaneous,Travel & Misc,820.64,Net Banking,Courier and parcel charges,2025-07
+TXN0623,2025-12-29,Expense,Entertainment,Weekend Outings,592.4,Debit Card,Day trip outing expenses,2025-12
+TXN0143,2025-03-22,Expense,Shopping,Personal Care,700.03,UPI,Skincare essentials,2025-03
+TXN0142,10-03-2025,Expense,Transportation,Metro & Bus,143.48,Cash,City metro commute,2025-03
+TXN0185,2025-04-12,Expense,Food & Dining,Food Delivery,470.49,UPI,Swiggy dinner order,2025-04
+TXN0020,2025-01-04,Expense,Entertainment,Movies & Events,234.31,Credit Card,Weekend movie ticket,2025-01
+TXN0173,2025-04-27,Expense,Shopping,Personal Care,321.18,UPI,Skincare essentials,2025-04
+TXN0548,2025-11-02,Expense,Utilities,Rent & Maintenance,6136.22,UPI,Monthly PG / flat rent,2025-11
+TXN0013,2025-01-26,Expense,Food & Dining,Restaurants,415.56,UPI,Dinner with friends,2025-01
+TXN0306,2025-06-25,Expense,Education,Online Subscriptions,559.86,Credit Card,Cloud & learning subscription,2025-06
+TXN0026,2025-01-15,Expense,Food & Dining,Food Delivery,268.39, credit card  ,Late night snack order,2025-01
+TXN0656,2025-12-25,Expense,Food & Dining,Groceries,381.47,UPI,Monthly pantry restock,2025-12
+TXN0170,10-04-2025,Expense,Healthcare,Doctor Consultation,419.31,UPI,Dental checkup consultation,2025-04
+TXN0650,2025-12-20,Expense,Food & Dining,Food Delivery,244.44,Cash,Late night snack order,2025-12
+TXN0383,2025-08-19,Expense,Transportation,Vehicle Maintenance,660.46,UPI,Bike servicing and oil change,2025-08
+TXN0246,2025-05-07,Expense,Entertainment,Movies & Events,693.97,Credit Card,College fest concert pass,2025-05
+TXN0299,2025-06-03,Expense,Transportation,Vehicle Maintenance,789.78,UPI,Bike servicing and oil change,2025-06
+TXN0410,2025-08-17,Expense,Food & Dining,Restaurants,1103.51,UPI,Campus canteen & cafe,2025-08
+TXN0273,2025-06-23,Expense,Transportation,Metro & Bus,141.28,UPI,City metro commute,2025-06
+TXN0155,2025-03-12,Expense,Food & Dining,Restaurants,480.81,UPI,Campus canteen & cafe,2025-03
+TXN0127,2025-03-19,Expense,Food & Dining,Groceries,1079.28,Debit Card,Monthly pantry restock,2025-03
+TXN0444,2025-09-13,Expense,Food & Dining,Groceries,728.91,UPI,Fresh vegetables and dairy,2025-09
+TXN0288,2025-06-30,Expense,Miscellaneous,Gifts & Donations,728.3,Debit Card,Festival family gift,2025-06
+TXN0114,2025-03-24,Expense,Food & Dining,Restaurants,964.24,UPI,Weekend family meal,2025-03
+TXN0625,2025-12-09,Expense,Utilities,Internet & Mobile,521.43,UPI,Mobile 5G prepaid recharge,2025-12
+TXN0174,2025-04-18,Expense,Food & Dining,Restaurants,1091.16,UPI,Dinner with friends,2025-04
+TXN0399,2025-08-11,Expense,Food & Dining,Groceries,1296.22,UPI,Fresh vegetables and dairy,2025-08
+TXN0058,2025-02-12,Income,Cashback & Rewards,UPI Cashback & Merit,876.73,UPI,Cashback / merit reward credit,2025-02
+TXN0454,2025-09-19,Expense,Transportation,Metro & Bus,103.35,UPI,Daily college bus pass,2025-09
+TXN0223,2025-05-17,Expense,Healthcare,Pharmacy,461.51,Cash,First-aid pharmacy purchase,2025-05
+TXN0281,2025-06-16,Expense,Transportation,Metro & Bus,185.97,Debit Card,Daily college bus pass,2025-06
+TXN0018,2025-01-27,Expense,Utilities,Electricity,661.22,UPI,Monthly electricity bill,2025-01
+TXN0432,2025-09-01,Expense,Transportation,Metro & Bus,116.26,UPI,City metro commute,2025-09
+TXN0323,2025-07-14,Expense,Utilities,Electricity,978.85, upi  ,Monthly electricity bill,2025-07
+TXN0256,2025-05-25,Expense,Food & Dining,Coffee & Snacks,182.8,Net Banking,Evening tea and snacks,2025-05
+TXN0560,2025-11-24,Expense,FOOD & DINING,Food Delivery,425.91,UPI,Late night snack order,2025-11
+TXN0647,2025-12-19,Expense,Food & Dining,Groceries,1088.06,,Fresh vegetables and dairy,2025-12
+TXN0191,2025-04-15,Expense,Food & Dining,Groceries,638.36,Credit Card,Local supermarket groceries,2025-04
+TXN0413,2025-08-25,Expense,Utilities,Electricity,1494.31,Debit Card,Monthly electricity bill,2025-08
+TXN0595,2025-11-30,Expense,Transportation,Fuel,785.0,UPI,Two-wheeler petrol refill,2025-11
+TXN0457,2025-09-29,Expense,Shopping,Clothing,2269.76,Debit Card,Casual apparel purchase,2025-09
+TXN0095,2025-02-21,Expense,Food & Dining,Restaurants,1230.8,UPI,Campus canteen & cafe,2025-02
+TXN0181,2025-04-23,Expense,Utilities,Electricity,1142.87,Credit Card,Prepaid meter recharge,2025-04
+TXN0302,2025-06-08,Expense,Food & Dining,Food Delivery,636.22,Debit Card,Zomato lunch delivery,2025-06
+TXN0483,2025-09-26,Expense,Entertainment,Streaming Apps,562.66,UPI,OTT monthly subscription,2025-09
+TXN0620,2025-12-07,Expense,Entertainment,Weekend Outings,944.8,Net Banking,Day trip outing expenses,2025-12
+TXN0425,2025-09-05,Income,Salary & Stipend,Monthly Stipend,40331.56,Net Banking,Monthly internship stipend / allowance,2025-09
+TXN0405,2025-08-03,Expense,Food & Dining,Food Delivery,386.97,Credit Card,Swiggy dinner order,2025-08
+TXN0006,2025-01-14,Expense,Education,Course Fees,1348.61,Debit Card,Certification module fee,2025-01
+TXN0046,2025-01-03,Expense,Food & Dining,Restaurants,973.94,UPI,Weekend family meal,2025-01
+TXN0378,2025-08-02,Expense,Education,Books & Supplies,524.07,UPI,Notebooks and stationery,2025-08
+TXN0508,2025-10-23,Expense,Shopping,Clothing,2428.74,Cash,Casual apparel purchase,2025-10
+TXN0520,2025-10-13,Expense,Food & Dining,Coffee & Snacks,300.82,UPI,Bakery snacks,2025-10
+TXN0017,2025-01-31,Expense,Food & Dining,Groceries,791.65,UPI,Local supermarket groceries,2025-01
+TXN0049,2025-01-23,Expense,Shopping,Personal Care,222.48,UPI,Toiletries and grooming,2025-01
+TXN0653,2025-12-03,Expense,Food & Dining,Groceries,1395.7,Credit Card,Local supermarket groceries,2025-12
+TXN0618,2025-12-05,Expense,Shopping,Clothing,1074.41,UPI,Seasonal footwear shopping,2025-12
+TXN0004,2025-01-31,Income,Cashback & Rewards,UPI Cashback & Merit,1183.21,UPI,,2025-01
+TXN0423,2025-08-27,Expense,Food & Dining,Food Delivery,352.42,UPI,Zomato lunch delivery,2025-08
+TXN0389,2025-08-04,Expense,Shopping,Home Essentials,1091.44,Debit Card,Kitchen utensils & storage,2025-08
+TXN0317,2025-07-24,Expense,Food & Dining,Groceries,996.97,Credit Card,Local supermarket groceries,2025-07
+TXN0284,2025-06-16,Expense,Utilities,Electricity,1433.1,Debit Card,Monthly electricity bill,2025-06
+TXN0474,2025-09-02,Expense,Entertainment,Weekend Outings,1084.77,Debit Card,Friends bowling & cafe,2025-09
+TXN0286,2025-06-14,Expense,Transportation,Cab & Auto,197.87,UPI,Auto rickshaw commute,2025-06
+TXN0612,2025-12-29,Expense,Transportation,Metro & Bus,55.46, upi  ,Metro smart card recharge,2025-12
+TXN0226,2025-05-27,Expense,Shopping,Personal Care,712.2,UPI,Haircut and salon,2025-05
+TXN0027,2025-01-05,Expense,Education,Online Subscriptions,675.39,Debit Card,Coding platform monthly plan,2025-01
+TXN0532,2025-10-16,Expense,Education,Exam & Workshop,520.96,Debit Card,College seminar pass,2025-10
+TXN0264,2025-06-04,Expense,Food & Dining,Coffee & Snacks,203.31,UPI,Bakery snacks,2025-06
+TXN0051,2025-01-09,Expense,Entertainment,Movies & Events,288.76,Credit Card,College fest concert pass,2025-01
+TXN0365,14/07/2025,Expense,Education,Books & Supplies,863.81,Credit Card,Data analytics textbook,2025-07
+TXN0230,2025-05-15,Expense,Education,Books & Supplies,378.51,UPI,Notebooks and stationery,2025-05
+TXN0038,2025-01-17,Expense,Food & Dining,Coffee & Snacks,91.28,UPI,Evening tea and snacks,2025-01
+TXN0158,2025-04-08,Income,Freelance & Bonus,Data & Tutoring Gig,6087.96,UPI,Freelance analytics / peer tutoring payout,2025-04
+TXN0238,2025-05-04,Expense,Transportation,Metro & Bus,171.01,UPI,City metro commute,2025-05
+TXN0648,2025-12-26,Expense,Shopping,Clothing,1795.66,UPI,Casual apparel purchase,2025-12
+TXN0375,2025-08-15,Expense,Entertainment,Streaming Apps,246.48,Net Banking,Music streaming plan,2025-08
+TXN0371,2025-08-03,Expense,Utilities,Rent & Maintenance,6183.08,UPI,Monthly PG / flat rent,2025-08
+TXN0176,2025-04-17,Expense,Transportation,Cab & Auto,407.57,Debit Card,Auto rickshaw commute,2025-04
+TXN0571,2025-11-30,Expense,Shopping,Electronics,2682.32,Net Banking,USB-C accessories & cables,2025-11
+TXN0452,2025-09-06,Expense,Transportation,Cab & Auto,470.56,Net Banking,Auto rickshaw commute,2025-09
+TXN0195,2025-04-05,Expense,Utilities,Internet & Mobile,766.56,UPI,Mobile 5G prepaid recharge,2025-04
+TXN0573,2025-11-29,Expense,Food & Dining,Food Delivery,259.34,Credit Card,Swiggy dinner order,2025-11
+TXN0486,2025-10-08,Income,Cashback & Rewards,UPI Cashback & Merit,1271.3,UPI,Cashback / merit reward credit,2025-10
+TXN0422,27-Aug-2025,Expense,Transportation,Fuel,708.95,Debit Card,Fuel station top-up,2025-08
+TXN0652,2025-12-03,Expense,Entertainment,Weekend Outings,370.0,UPI,Day trip outing expenses,2025-12
+TXN0579,2025-11-15,Expense,Transportation,Metro & Bus,64.34,UPI,Metro smart card recharge,2025-11
+TXN0068,2025-02-17,Expense,Food & Dining,Food Delivery,388.44,UPI,Swiggy dinner order,2025-02
+TXN0469,2025-09-21,Expense,Shopping,Personal Care,363.78,Credit Card,Skincare essentials,2025-09
+TXN0169,2025-04-01,Expense,Food & Dining,Restaurants,966.85, credit card  ,Weekend family meal,2025-04
+TXN0421,2025-08-15,Expense,Education,Books & Supplies,190.61,UPI,Data analytics textbook,2025-08
+TXN0163,2025-04-06,Expense,Food & Dining,Groceries,989.76,UPI,Local supermarket groceries,2025-04
+TXN0310,2025-07-04,Income,Salary & Stipend,Monthly Stipend,36279.58,Net Banking,Monthly internship stipend / allowance,2025-07
+TXN0194,2025-04-26,Expense,Shopping,Personal Care,257.53,UPI,Skincare essentials,2025-04
+TXN0450,2025-09-16,Expense,Entertainment,Weekend Outings,850.12,UPI,Day trip outing expenses,2025-09
+TXN0366,2025-07-11,Expense,Shopping,Clothing,2348.84,Net Banking,College formal wear,2025-07
+TXN0384,2025-08-12,Expense,Food & Dining,Groceries,786.5,Credit Card,Monthly pantry restock,2025-08
+TXN0608,2025-12-05,Income,Salary & Stipend,Monthly Stipend,39707.79,Net Banking,Monthly internship stipend / allowance,2025-12
+TXN0468,2025-09-06,Expense,Transportation,Metro & Bus,109.47,UPI,Metro smart card recharge,2025-09
+TXN0153,2025-03-30,Expense,Food & Dining,Groceries,585.75,UPI,Monthly pantry restock,
+TXN0453,2025-09-02,Expense,  transportation ,Metro & Bus,130.45,UPI,Daily college bus pass,2025-09
+TXN0665,2025-02-30,Expense,Entertainment,Movies & Events,420.0,UPI,Impossible calendar date,2025-02
+TXN0227,2025-05-26,Expense,Shopping,Personal Care,533.0,UPI,Skincare essentials,2025-05
+TXN0430,2025-09-01,Expense,Transportation,Fuel,657.71,Cash,Two-wheeler petrol refill,2025-09
+TXN0542,2025-10-21,Expense,Transportation,Fuel,380.0,UPI,Two-wheeler petrol refill,2025-10
+TXN0104,2025-02-17,Expense,Shopping,Electronics,2231.86,UPI,Earphones replacement,2025-02
+TXN0643,2025-12-13,Expense,Utilities,Water & Gas,585.61,UPI,Monthly water utility,2025-12
+TXN0075,2025-02-03,Expense,Entertainment,Weekend Outings,1152.5,Debit Card,Friends bowling & cafe,2025-02
+TXN0116,2025-03-06,Expense,Utilities,Water & Gas,459.07,Credit Card,Monthly water utility,2025-03
+TXN0408,2025-08-03,Expense,MISCELLANEOUS,Travel & Misc,236.27,Debit Card,Courier and parcel charges,2025-08
+TXN0651,2025-12-22,Expense,Transportation,Fuel,443.4,Credit Card,Two-wheeler petrol refill,2025-12
+TXN0120,2025-03-19,Expense,Transportation,Metro & Bus,83.86,Net Banking,City metro commute,2025-03
+TXN0507,2025-10-03,Expense,Education,Online Subscriptions,753.41,Credit Card,E-book pass,2025-10
+TXN0152,2025-03-21,Expense,Miscellaneous,Travel & Misc,491.74,UPI,Courier and parcel charges,2025-03
+TXN0404,2025-08-22,Expense,Food & Dining,Food Delivery,481.7,UPI,Swiggy dinner order,2025-08
+TXN0636,2025-12-27,Expense,Transportation,Cab & Auto,172.18,UPI,Auto rickshaw commute,2025-12
+TXN0208,2025-05-04,Income,Salary & Stipend,Monthly Stipend,40364.99,Net Banking,Monthly internship stipend / allowance,2025-05
+TXN0431,2025-09-22,Expense,Transportation,Metro & Bus,49.31,UPI,City metro commute,2025-09
+TXN0401,2025-08-24,Expense,Transportation,Metro & Bus,125.9,UPI,Daily college bus pass,2025-08
+TXN0446,2025-09-24,Expense,Miscellaneous,Emergency Misc,517.83,UPI,Unplanned repair expense,2025-09
+TXN0522,2025-10-22,Expense,Miscellaneous,Emergency Misc,365.72,UPI,Unplanned repair expense,2025-10
+TXN0009,2025-01-29,Expense,Food & Dining,Groceries,1057.69,Cash,Monthly pantry restock,2025-01
+TXN0495,2025-10-09,Expense,Transportation,Metro & Bus,133.86,UPI,Daily college bus pass,2025-10
+TXN0037,2025-01-20,Expense,Entertainment,Streaming Apps,577.8,UPI,OTT monthly subscription,2025-01
+TXN0140,2025-03-19,Expense,Transportation,Metro & Bus,199.58,UPI,City metro commute,2025-03
+TXN0254,2025-05-24,Expense,Utilities,Internet & Mobile,739.61,UPI,Fiber broadband bill,2025-05
+TXN0304,2025-06-13,Expense,Food & Dining,Groceries,564.0,Cash,Fresh vegetables and dairy,2025-06
+TXN0502,2025-10-25,Expense,Entertainment,Gaming & Hobbies,897.04,UPI,Hobby art supplies,2025-10
+TXN0517,2025-10-05,Expense,Food & Dining,Food Delivery,860.73,UPI,Late night snack order,2025-10
+TXN0369,2025-08-10,Income,Freelance & Bonus,Data & Tutoring Gig,4295.25,UPI,Freelance analytics / peer tutoring payout,2025-08
+TXN0060,2025-02-24,Expense,Food & Dining,Groceries,508.61,Debit Card,Local supermarket groceries,2025-02
+TXN0112,2025-03-01,Expense,Utilities,Water & Gas,380.07,UPI,Cooking gas cylinder refill,2025-03
+TXN0607,2025-11-24,Expense,Utilities,Electricity,1344.31,UPI,Prepaid meter recharge,2025-11
+TXN0645,2025-12-22,Expense,Miscellaneous,Gifts & Donations,968.32,Debit Card,Festival family gift,2025-12
+TXN0465,2025-09-04,Expense,Food & Dining,Groceries,1026.03,Debit Card,Fresh vegetables and dairy,2025-09
+TXN0263,2025-06-02,Expense,Healthcare,Pharmacy,187.66,Debit Card,Medicines and vitamins,2025-06
+TXN0639,2025-12-17,Expense,Food & Dining,Coffee & Snacks,215.0,Net Banking,Bakery snacks,2025-12
+TXN0298,2025-06-22,Expense,Transportation,Cab & Auto,146.8,Credit Card,Auto rickshaw commute,2025-06
+TXN0415,2025-08-10,Expense,Food & Dining,Restaurants,609.54,UPI,Dinner with friends,2025-08
+TXN0151,2025-03-28,Expense,Entertainment,Movies & Events,574.17,UPI,Weekend movie ticket,2025-03
+TXN0434,2025-09-10,Expense,Food & Dining,Coffee & Snacks,134.08,Cash,Cafe coffee break,2025-09
+TXN0441,2025-09-04,Expense,Miscellaneous,Gifts & Donations,347.03,UPI,Festival family gift,2025-09
+TXN0267,2025-06-25,Expense,Transportation,Vehicle Maintenance,604.59,Debit Card,Bike servicing and oil change,2025-06
+TXN0586,2025-11-15,Expense,Education,Books & Supplies,201.79,UPI,Notebooks and stationery,2025-11
+TXN0360,2025-07-16,Expense,Food & Dining,Food Delivery,612.55,UPI,Late night snack order,2025-07
+TXN0598,2025-11-27,Expense,Food & Dining,Groceries,591.31,UPI,Local supermarket groceries,2025-11
+TXN0039,2025-01-27,Expense,Miscellaneous,Emergency Misc,681.57,Net Banking,Unplanned repair expense,2025-01
+TXN0128,2025-03-31,Expense,Shopping,Personal Care,609.25,Net Banking,Skincare essentials,2025-03
+TXN0424,2025-08-31,Expense,Entertainment,Gaming & Hobbies,193.81,Credit Card,Hobby art supplies,2025-08
+TXN0417,2025-08-08,Expense,Utilities,Electricity,1600.62,UPI,Prepaid meter recharge,2025-08
+TXN0308,2025-06-09,Expense,Transportation,Cab & Auto,289.03,UPI,Ola cab booking,2025-06
+TXN0199,2025-04-22,Expense,Utilities,Water & Gas,365.91,UPI,Monthly water utility,2025-04
+TXN0352,2025-07-04,Expense,Food & Dining,Food Delivery,432.64,Debit Card,Late night snack order,2025-07
+TXN0466,2025-09-13,Expense,Food & Dining,Coffee & Snacks,202.22,UPI,Bakery snacks,2025-09
+TXN0147,2025-03-11,Expense,Healthcare,Doctor Consultation,758.27,Debit Card,Dental checkup consultation,2025-03
+TXN0451,2025-09-20,Expense,Food & Dining,Food Delivery,201.23,UPI,Zomato lunch delivery,2025-09
+TXN0626,2025-12-11,Expense,Entertainment,Weekend Outings,417.46,Credit Card,Friends bowling & cafe,2025-12
+TXN0501,2025-10-08,Expense,Food & Dining,Groceries,1213.97,Debit Card,Local supermarket groceries,2025-10
+TXN0420,2025-08-22,Expense,Shopping,Clothing,609.28,UPI,Seasonal footwear shopping,2025-08
+TXN0443,2025-09-11,Expense,Food & Dining,Groceries,579.47,UPI,Local supermarket groceries,2025-09
+TXN0600,2025-11-10,Expense,Shopping,Clothing,2065.19,UPI,Casual apparel purchase,2025-11
+TXN0148,2025-03-21,Expense,Food & Dining,Groceries,668.29,UPI,Fresh vegetables and dairy,2025-03
+TXN0531,2025-10-31,Expense,Food & Dining,Food Delivery,431.61,Debit Card,Swiggy dinner order,2025-10
+TXN0349,2025-07-27,Expense,Food & Dining,Food Delivery,559.98,UPI,Swiggy dinner order,2025-07
+TXN0464,2025-09-26,Expense,Transportation,Metro & Bus,201.71,Credit Card,Metro smart card recharge,2025-09
+TXN0326,2025-07-08,Expense,Entertainment,Gaming & Hobbies,488.72,Debit Card,Indoor sports & gaming,2025-07
+TXN0512,2025-10-23,Expense,Education,Course Fees,1593.43,UPI,Certification module fee,2025-10
+TXN0124,2025-03-27,Expense,Food & Dining,Food Delivery,445.71,UPI,Swiggy dinner order,2025-03
+TXN0572,2025-11-15,Expense,Food & Dining,Restaurants,831.27,UPI,Weekend family meal,2025-11
+TXN0097,2025-02-17,Expense,Food & Dining,Groceries,1378.43,Credit Card,Fresh vegetables and dairy,2025-02
+TXN0144,2025-03-05,Expense,Transportation,Metro & Bus,76.36,UPI,Metro smart card recharge,2025-03
+TXN0240,2025-05-30,Expense,Entertainment,Weekend Outings,1042.68,UPI,Friends bowling & cafe,2025-05
+TXN0395,2025-08-06,Expense,Food & Dining,Restaurants,817.36,UPI,Dinner with friends,2025-08
+TXN0470,2025-09-09,Expense,Transportation,Cab & Auto,506.14,Net Banking,Uber ride to station,2025-09
+TXN0494,2025-10-02,Expense,Transportation,Fuel,981.95,Debit Card,Fuel station top-up,2025-10
+TXN0098,2025-02-07,Expense,Shopping,Personal Care,245.63,UPI,Haircut and salon,2025-02
+TXN0372,2025-08-22,Expense,Shopping,Electronics,1680.33,UPI,Earphones replacement,2025-08
+TXN0325,2025-07-09,Expense,Food & Dining,Food Delivery,331.48,UPI,Late night snack order,2025-07
+TXN0280,2025-06-28,Expense,Miscellaneous,Emergency Misc,305.7,Net Banking,Unplanned repair expense,2025-06
+TXN0294,2025-06-06,Expense,Food & Dining,Groceries,1361.52,Net Banking,Local supermarket groceries,2025-06
+TXN0255,27-May-2025,Expense,Food & Dining,Food Delivery,518.33,UPI,Swiggy dinner order,2025-05
+TXN0401,2025-08-24,Expense,Transportation,Metro & Bus,125.9,UPI,Daily college bus pass,2025-08
+TXN0123,2025-03-24,Expense,Utilities,Internet & Mobile,853.78,Debit Card,Fiber broadband bill,2025-03
+TXN0184,2025-04-01,Expense,Miscellaneous,Travel & Misc,697.91,Net Banking,Courier and parcel charges,2025-04
+TXN0203,2025-04-29,Expense,Food & Dining,Food Delivery,283.86,UPI,Late night snack order,2025-04
+TXN0439,2025-09-21,Expense,Transportation,Metro & Bus,82.92,UPI,City metro commute,2025-09
+TXN0324,2025-07-15,Expense,Transportation,Metro & Bus,175.32,UPI,Metro smart card recharge,2025-07
+TXN0247,2025-05-20,Expense,Transportation,Metro & Bus,79.45,Credit Card,Metro smart card recharge,2025-05
+TXN0416,2025-08-01,Expense,Entertainment,Movies & Events,431.08,UPI,College fest concert pass,2025-08
+TXN0198,2025-04-26,Expense,Food & Dining,Food Delivery,404.93,UPI,Late night snack order,2025-04
+TXN0546,2025-11-29,Income,Freelance & Bonus,Data & Tutoring Gig,8764.86,UPI,Freelance analytics / peer tutoring payout,2025-11
+TXN0640,2025-12-03,Expense,Healthcare,Pharmacy,504.9,UPI,First-aid pharmacy purchase,2025-12
+TXN0172,2025-04-01,Expense,Miscellaneous,Travel & Misc,271.38,Net Banking,Outstation train ticket,2025-04
+TXN0597,2025-11-23,Expense,Shopping,Home Essentials,332.48,UPI,Kitchen utensils & storage,2025-11
+TXN0619,2025-12-09,Expense,Transportation,Cab & Auto,162.55,UPI,Ola cab booking,2025-12
+TXN0126,2025-03-06,Expense,Food & Dining,Coffee & Snacks,145.16,UPI,Evening tea and snacks,2025-03
+TXN0403,2025-08-17,Expense,Education,Online Subscriptions,764.99,Credit Card,E-book pass,2025-08
+TXN0534,2025-10-22,Expense,Entertainment,Streaming Apps,555.42,UPI,OTT monthly subscription,2025-10
+TXN0526,2025-10-18,Expense,Transportation,Cab & Auto,484.0,UPI,Ola cab booking,2025-10
+TXN0224,2025-05-02,Expense,Shopping,Clothing,1707.13,Cash,Casual apparel purchase,2025-05
+TXN0553,2025-11-03,Expense,Entertainment,Weekend Outings,1405.51,UPI,Day trip outing expenses,2025-11
+TXN0343,2025-07-23,Expense,Entertainment,Movies & Events,514.99,UPI,Weekend movie ticket,2025-07
+TXN0054,2025-01-31,Expense,Transportation,Metro & Bus,82.6,Credit Card,City metro commute,2025-01
+TXN0220,2025-05-10,Expense,Education,Online Subscriptions,696.75, upi  ,Cloud & learning subscription,2025-05
+TXN0130,2025-03-23,Expense,Transportation,Cab & Auto,378.18,Cash,Auto rickshaw commute,2025-03
+TXN0613,2025-12-31,Expense,Miscellaneous,Gifts & Donations,855.6,UPI,Birthday gift for friend,2025-12
+TXN0514,2025-10-22,Expense,Food & Dining,Food Delivery,383.95,Credit Card,Late night snack order,2025-10
+TXN0187,2025-04-12,Expense,Food & Dining,Groceries,1059.33,UPI,Local supermarket groceries,2025-04
+TXN0616,2025-12-11,Expense,Food & Dining,Groceries,332.75,Net Banking,Local supermarket groceries,2025-12
+TXN0588,2025-11-28,Expense,Food & Dining,Coffee & Snacks,325.17,UPI,Bakery snacks,2025-11
+TXN0387,2025-08-05,Expense,Food & Dining,Coffee & Snacks,155.04,Net Banking,Bakery snacks,2025-08
+TXN0654,2025-12-05,Expense,Shopping,Electronics,2407.22,UPI,Computer mouse & pad,2025-12
+TXN0510,2025-10-05,Expense,Food & Dining,Food Delivery,555.31,Debit Card,Swiggy dinner order,2025-10
+TXN0268,2025-06-30,Expense,Food & Dining,Food Delivery,276.6,Net Banking,Swiggy dinner order,2025-06
+TXN0442,2025-09-03,Expense,Food & Dining,Food Delivery,187.06,UPI,Late night snack order,2025-09
+TXN0497,2025-10-28,Expense,Shopping,Clothing,2420.4, net banking  ,Casual apparel purchase,2025-10
+TXN0113,2025-03-19,Expense,Food & Dining,Food Delivery,659.21,Cash,Zomato lunch delivery,2025-03
+TXN0233,2025-05-09,Expense,Food & Dining,Food Delivery,679.3,UPI,Swiggy dinner order,2025-05
+TXN0585,2025-11-01,Expense,Entertainment,Movies & Events,428.24,Net Banking,Weekend movie ticket,2025-11
+TXN0374,2025-08-21,Expense,Utilities,Electricity,1320.35,UPI,Prepaid meter recharge,2025-08
+TXN0234,2025-05-09,Expense,Transportation,Cab & Auto,492.49,UPI,Ola cab booking,2025-05
+TXN0535,2025-10-02,Expense,Food & Dining,Restaurants,1644.31, upi  ,Campus canteen & cafe,2025-10
+TXN0318,2025-07-28,Expense,Food & Dining,Groceries,1352.53,UPI,Local supermarket groceries,2025-07
+TXN0411,2025-08-01,Expense,Food & Dining,Coffee & Snacks,199.29,UPI,Cafe coffee break,2025-08
+TXN0602,2025-11-22,Expense,Shopping,Personal Care,979.64,Cash,Toiletries and grooming,2025-11
+TXN0359,26-07-2025,Expense,Food & Dining,Groceries,1088.87,Debit Card,Fresh vegetables and dairy,2025-07
+TXN0259,2025-05-03,Expense,Food & Dining,Food Delivery,268.07,Net Banking,Swiggy dinner order,2025-05
+TXN0283,2025-06-03,Expense,Food & Dining,Restaurants,1092.59,UPI,Dinner with friends,2025-06
+TXN0377,2025-08-11,Expense,Shopping,Personal Care,239.7,Debit Card,Haircut and salon,2025-08
+TXN0385,2025-08-04,Expense,Food & Dining,Food Delivery,257.14,UPI,Late night snack order,2025-08
+TXN0225,2025-05-17,Expense,Transportation,Cab & Auto,119.52,Net Banking,Uber ride to station,2025-05
+TXN0641,2025-12-10,Expense,Food & Dining,Groceries,1032.06,Credit Card,Monthly pantry restock,2025-12
+TXN0551,2025-11-22,Expense,Food & Dining,Restaurants,623.61,Credit Card,Weekend family meal,2025-11
+TXN0473,2025-09-18,Expense,Transportation,Fuel,1175.89,Debit Card,Fuel station top-up,2025-09
+TXN0348,2025-07-29,Expense,Utilities,Water & Gas,317.89,UPI,Monthly water utility,2025-07
+TXN0506,2025-10-07,Expense,Entertainment,Movies & Events,1039.07,Credit Card,Weekend movie ticket,2025-10
+TXN0050,2025-01-23,Expense,Miscellaneous,Travel & Misc,851.78,UPI,Courier and parcel charges,2025-01
+TXN0624,2025-12-27,Expense,Transportation,Cab & Auto,196.14,UPI,Ola cab booking,2025-12
+TXN0574,2025-11-13,Expense,Utilities,Electricity,1526.18,Net Banking,Prepaid meter recharge,2025-11
+TXN0086,2025-02-21,Expense,Transportation,Metro & Bus,205.32,UPI,City metro commute,2025-02
+TXN0243,2025-05-27,Expense,Food & Dining,Groceries,791.22,UPI,Monthly pantry restock,2025-05
+TXN0160,2025-04-10,Expense,Food & Dining,Food Delivery,521.63,UPI,Late night snack order,2025-04
+TXN0525,2025-10-05,Expense,Food & Dining,Food Delivery,379.59,UPI,Zomato lunch delivery,2025-10
+TXN0036,2025-01-17,Expense,Food & Dining,Groceries,919.24,Credit Card,Fresh vegetables and dairy,2025-01
+TXN0541,2025-10-03,Expense,Transportation,Vehicle Maintenance,1060.53,UPI,Tire puncture repair,2025-10
+TXN0171,2025-04-21,Expense,Food & Dining,Food Delivery,675.89,UPI,Late night snack order,2025-04
+TXN0576,2025-11-18,Expense,Food & Dining,Food Delivery,285.42,UPI,Late night snack order,2025-11
+TXN0568,2025-11-08,Expense,Transportation,Cab & Auto,178.85,Credit Card,Ola cab booking,2025-11
+TXN0635,2025-12-01,Expense,Utilities,Electricity,1280.87,Debit Card,Prepaid meter recharge,2025-12
+TXN0096,2025-02-13,Expense,Shopping,Clothing,2185.67,UPI,College formal wear,2025-02
+TXN0241,2025-05-07,Expense,Entertainment,Weekend Outings,752.31,UPI,Day trip outing expenses,2025-05
+TXN0461,2025-09-22,Expense,Transportation,Metro & Bus,58.75,UPI,City metro commute,2025-09
+TXN0554,2025-11-28,Expense,Entertainment,Weekend Outings,948.45,UPI,,2025-11
+TXN0590,2025-11-11,Expense,Transportation,Fuel,999.65,Debit Card,Fuel station top-up,2025-11
+TXN0207,2025-04-11,Expense,Food & Dining,Food Delivery,577.23,Debit Card,Swiggy dinner order,2025-04
+TXN0393,2025-08-22,Expense,Transportation,Cab & Auto,277.41,UPI,Ola cab booking,2025-08
+TXN0398,2025-08-15,Expense,Transportation,Cab & Auto,139.44,Net Banking,Ola cab booking,2025-08
+TXN0569,2025-11-27,Expense,Food & Dining,Food Delivery,826.92,UPI,Swiggy dinner order,2025-11
+TXN0218,2025-05-11,Expense,Education,Online Subscriptions,843.25,Debit Card,Coding platform monthly plan,2025-05
+TXN0005,2025-01-04,Expense,Utilities,Rent & Maintenance,6356.06,UPI,Monthly PG / flat rent,2025-01
+TXN0630,2025-12-01,Expense,Food & Dining,Groceries,1248.45,UPI,Fresh vegetables and dairy,2025-12
+TXN0547,2025-11-28,Income,Freelance & Bonus,Data & Tutoring Gig,4870.02,UPI,Freelance analytics / peer tutoring payout,2025-11
+TXN0099,2025-02-13,Expense,Shopping,Electronics,2235.39,UPI,Computer mouse & pad,2025-02
+TXN0407,2025-08-23,Expense,Miscellaneous,Gifts & Donations,815.16,Net Banking,Festival family gift,2025-08
+TXN0503,2025-10-18,Expense,Food & Dining,Food Delivery,852.68,Debit Card,Late night snack order,2025-10
+TXN0048,2025-01-30,Expense,Education,Exam & Workshop,522.12,UPI,College seminar pass,2025-01
+TXN0033,2025-01-12,Expense,Shopping,Personal Care,172.75,Net Banking,Haircut and salon,2025-01
+TXN0201,2025-04-24,Expense,Transportation,Cab & Auto,327.2,UPI,Ola cab booking,2025-04
+TXN0135,2025-03-12,Expense,Food & Dining,Groceries,1049.33,Credit Card,Fresh vegetables and dairy,2025-03
+TXN0028,2025-01-06,Expense,Food & Dining,Food Delivery,200.81,UPI,Zomato lunch delivery,2025-01
+TXN0592,2025-11-12,Expense,Transportation,Metro & Bus,77.7,UPI,Daily college bus pass,2025-11
+TXN0231,2025-05-18,Expense,Food & Dining,Restaurants,1114.75,UPI,Dinner with friends,2025-05
+TXN0490,2025-10-03,Expense,Entertainment,Movies & Events,892.27,UPI,College fest concert pass,2025-10
+TXN0379,2025-08-24,Expense,Food & Dining,Food Delivery,551.45,Credit Card,Swiggy dinner order,2025-08
+TXN0289,2025-06-07,Expense,Transportation,Cab & Auto,124.72,Cash,Uber ride to station,2025-06
+TXN0419,2025-08-07,Expense,Food & Dining,Groceries,470.97,UPI,Fresh vegetables and dairy,2025-08
+TXN0392,2025-08-20,Expense,Entertainment,Movies & Events,422.14,Debit Card,College fest concert pass,2025-08
+TXN0499,2025-10-31,Expense,Food & Dining,Restaurants,461.61,Debit Card,Campus canteen & cafe,2025-10
+TXN0139,2025-03-08,Expense,Utilities,Electricity,1496.01,UPI,,2025-03
+TXN0063,2025-02-01,Expense,Shopping,Personal Care,189.06,UPI,,2025-02
+TXN0472,2025-09-01,Expense,Transportation,Metro & Bus,141.16,Credit Card,Metro smart card recharge,2025-09
+TXN0129,2025-03-23,Expense,Miscellaneous,Bank Charges,266.7,UPI,Annual card maintenance fee,2025-03
+TXN0657,2025-12-02,Expense,Miscellaneous,Emergency Misc,275.52,Debit Card,Unplanned repair expense,2025-12
+TXN0521,2025-10-18,Expense,Food & Dining,Restaurants,1008.01,UPI,Campus canteen & cafe,2025-10
+TXN0065,2025-02-09,Expense,Utilities,Water & Gas,641.22,Credit Card,Monthly water utility,2025-02
+TXN0015,2025-01-14,Expense,Shopping,Clothing,761.88,UPI,College formal wear,2025-01
+TXN0157,2025-04-01,Income,Salary & Stipend,Monthly Stipend,38794.92,Net Banking,Monthly internship stipend / allowance,2025-04
+TXN0041,2025-01-01,Expense,Food & Dining,Restaurants,534.59,UPI,Weekend family meal,2025-01
+TXN0493,2025-10-16,Expense,Transportation,Vehicle Maintenance,420.1,Credit Card,Tire puncture repair,2025-10
+TXN0380,17-Aug-2025,Expense,Shopping,Electronics,1749.53,Debit Card,Earphones replacement,2025-08
+TXN0188,2025-04-29,Expense,Food & Dining,Groceries,1133.78,Net Banking,Fresh vegetables and dairy,2025-04
+TXN0217,2025-05-13,Expense,Healthcare,Pharmacy,585.26,Debit Card,Medicines and vitamins,2025-05
+TXN0053,2025-01-04,Expense,Transportation,Metro & Bus,116.66,Net Banking,Daily college bus pass,2025-01
+TXN0338,2025-07-26,Expense,Food & Dining,Groceries,936.86,Cash,Monthly pantry restock,2025-07
+TXN0296,2025-06-12,Expense,Food & Dining,Restaurants,809.31,Net Banking,Campus canteen & cafe,2025-06
+TXN0252,2025-05-15,Expense,Shopping,Home Essentials,845.27,UPI,Hostel room organizer,2025-05
+TXN0462,2025-09-28,Expense,Utilities,Electricity,1568.48,UPI,Monthly electricity bill,2025-09
+TXN0456,2025-09-17,Expense,Utilities,Electricity,1152.78,Credit Card,Monthly electricity bill,2025-09
+TXN0664,2025-11-20,Expense,Healthcare,Pharmacy,,Cash,Unreadable receipt amount,2025-11
+TXN0270,2025-06-24,Expense,Healthcare,Fitness & Wellness,604.47,UPI,Gym monthly membership,2025-06
+TXN0202,2025-04-14,Expense,Food & Dining,Groceries,1348.43,UPI,Monthly pantry restock,2025-04
+TXN0162,2025-04-05,Expense,Food & Dining,Groceries,1312.33,UPI,Monthly pantry restock,2025-04
+TXN0556,2025-11-17,Expense,Transportation,Metro & Bus,128.49,Net Banking,City metro commute,2025-11
+TXN0402,2025-08-12,Expense,Food & Dining,Food Delivery,535.7,UPI,Swiggy dinner order,2025-08
+TXN0477,2025-09-06,Expense,  entertainment ,Movies & Events,404.16,Credit Card,College fest concert pass,2025-09
+TXN0106,2025-02-04,Expense,Transportation,Fuel,1192.08,UPI,Fuel station top-up,2025-02
+TXN0566,2025-11-29,Expense,Food & Dining,Groceries,1649.22,UPI,Local supermarket groceries,2025-11
+TXN0390,2025-08-12,Expense,Utilities,Water & Gas,307.66,Credit Card,Monthly water utility,2025-08
+TXN0002,2025-01-26,Income,Freelance & Bonus,Data & Tutoring Gig,7684.21,Net Banking,Freelance analytics / peer tutoring payout,2025-01
+TXN0631,2025-12-12,Expense,Entertainment,Movies & Events,379.95,Cash,Weekend movie ticket,2025-12
+TXN0562,2025-11-06,Expense,Utilities,Water & Gas,596.19,Credit Card,Cooking gas cylinder refill,2025-11
+TXN0081,2025-02-16,Expense,Food & Dining,Groceries,1331.02,UPI,Fresh vegetables and dairy,2025-02
+TXN0206,2025-04-25,Expense,Entertainment,Streaming Apps,217.79,Cash,Music streaming plan,2025-04
+TXN0035,2025-01-10,Expense,Education,Course Fees,1787.67,Net Banking,Certification module fee,2025-01
+TXN0509,2025-10-19,Expense,Education,Online Subscriptions,752.67,Cash,Coding platform monthly plan,2025-10
+TXN0428,2025-09-06,Income,Cashback & Rewards,UPI Cashback & Merit,972.13,UPI,Cashback / merit reward credit,2025-09
+TXN0455,01/09/2025,Expense,Utilities,Electricity,1618.26,Cash,Prepaid meter recharge,2025-09
+TXN0367,2025-07-29,Expense,Food & Dining,Groceries,548.71,UPI,Local supermarket groceries,2025-07
+TXN0092,2025-02-24,Expense,Entertainment,Gaming & Hobbies,658.71,Credit Card,Hobby art supplies,2025-02
+TXN0340,2025-07-13,Expense,Entertainment,Streaming Apps,233.98,,Music streaming plan,2025-07
+TXN0565,2025-11-25,Expense,Food & Dining,Groceries,1338.78,UPI,Monthly pantry restock,2025-11
+TXN0346,2025-07-30,Expense,Transportation,Metro & Bus,192.4,UPI,Metro smart card recharge,2025-07
+TXN0242,2025-05-10,Expense,Utilities,Electricity,951.5,UPI,Prepaid meter recharge,2025-05
+TXN0014,2025-01-09,Expense,Entertainment,Weekend Outings,940.55,UPI,Day trip outing expenses,2025-01
+TXN0316,26-Jul-2025,Expense,Transportation,Fuel,786.72,UPI,Fuel station top-up,2025-07
+TXN0601,2025-11-06,Expense,Healthcare,Pharmacy,199.92,Cash,Medicines and vitamins,2025-11
+TXN0388,2025-08-11,Expense,Miscellaneous,Gifts & Donations,443.78,UPI,Birthday gift for friend,2025-08
+TXN0274,2025-06-04,Expense,Utilities,Water & Gas,596.1,UPI,Monthly water utility,2025-06
+TXN0167,2025-04-25,Expense,Food & Dining,Restaurants,862.71,UPI,Campus canteen & cafe,2025-04
+TXN0661,2025-06-18,Expense,Shopping,Clothing,0.0,Debit Card,Zero-amount test swipe,2025-06
+TXN0485,2025-10-17,Income,Freelance & Bonus,Data & Tutoring Gig,9416.18,Net Banking,Freelance analytics / peer tutoring payout,2025-10
+TXN0659,2025-12-18,Expense,Miscellaneous,Bank Charges,227.69,Debit Card,Annual card maintenance fee,2025-12
+TXN0505,2025-10-08,Expense,Shopping,Clothing,3000.63,UPI,Casual apparel purchase,2025-10
+TXN0244,2025-05-01,Expense,Education,Course Fees,976.8,Net Banking,Certification module fee,2025-05
+TXN0567,2025-11-16,Expense,Miscellaneous,Gifts & Donations,654.06,Credit Card,Festival family gift,2025-11
+TXN0563,2025-11-26,Expense,Food & Dining,Food Delivery,812.28,UPI,Late night snack order,2025-11
+TXN0190,2025-04-08,Expense,Food & Dining,Food Delivery,659.67,Debit Card,Late night snack order,2025-04
+TXN0476,2025-09-21,Expense,Food & Dining,Restaurants,478.23,Net Banking,Dinner with friends,2025-09
+TXN0511,2025-10-02,Expense,Transportation,Cab & Auto,349.93,Debit Card,Uber ride to station,2025-10
+TXN0059,2025-02-04,Expense,Utilities,Rent & Maintenance,5869.29,UPI,Monthly PG / flat rent,2025-02
+TXN0475,2025-09-15,Expense,Food & Dining,Coffee & Snacks,183.2,UPI,Cafe coffee break,2025-09
+TXN0561,2025-11-05,Expense,Education,Books & Supplies,573.58,UPI,Lab printouts & binding,2025-11
+TXN0253,2025-05-09,Expense,Shopping,Personal Care,313.51,Credit Card,Skincare essentials,2025-05
+TXN0022,2025-01-22,Expense,Transportation,Cab & Auto,233.62,UPI,Uber ride to station,2025-01
+TXN0314,2025-07-14,Expense,Shopping,Home Essentials,775.34,UPI,Kitchen utensils & storage,2025-07
+TXN0460,2025-09-04,Expense,Healthcare,Pharmacy,323.66,Credit Card,First-aid pharmacy purchase,2025-09
+TXN0161,2025-04-10,Expense,Healthcare,Pharmacy,410.28,Credit Card,Medicines and vitamins,2025-04
+TXN0277,2025-06-14,Expense,Utilities,Electricity,1361.31,Credit Card,Monthly electricity bill,2025-06
+TXN0192,2025-04-27,Expense,Healthcare,Fitness & Wellness,988.54,Cash,Yoga mat & wellness,2025-04
+TXN0386,2025-08-10,Expense,Shopping,Clothing,1736.89,Credit Card,Seasonal footwear shopping,2025-08
+TXN0414,2025-08-20,Expense,Healthcare,Pharmacy,556.54,UPI,First-aid pharmacy purchase,2025-08
+TXN0492,2025-10-27,Expense,Food & Dining,Food Delivery,518.92,Credit Card,Late night snack order,2025-10
+TXN0344,2025-07-06,Expense,Transportation,Metro & Bus,183.29,Net Banking,Daily college bus pass,2025-07
+TXN0309,2025-06-23,Expense,Transportation,Cab & Auto,137.4,UPI,Uber ride to station,2025-06
+TXN0131,2025-03-31,Expense,Food & Dining,Restaurants,1007.48,UPI,Dinner with friends,2025-03
+TXN0100,2025-02-04,Expense,Transportation,Cab & Auto,304.41,UPI,Auto rickshaw commute,2025-02
+TXN0373,14-08-2025,Expense,Food & Dining,Restaurants,532.88,UPI,Dinner with friends,2025-08
+TXN0088,2025-02-18,Expense,Miscellaneous,Bank Charges,212.53,Net Banking,ATM & SMS alert fee,2025-02
+TXN0459,2025-09-12,Expense,Transportation,Metro & Bus,159.33,Cash,Metro smart card recharge,2025-09
+TXN0331,2025-07-28,Expense,Utilities,Electricity,1021.74, upi  ,Prepaid meter recharge,2025-07
+TXN0215,2025-05-31,Expense,Education,Course Fees,804.34,Net Banking,Certification module fee,2025-05
+TXN0467,2025-09-15,Expense,Food & Dining,Food Delivery,448.59,UPI,Swiggy dinner order,2025-09
+TXN0122,2025-03-12,Expense,Shopping,Clothing,2112.29,UPI,Seasonal footwear shopping,2025-03
+TXN0615,2025-12-15,Expense,Food & Dining,Restaurants,423.51,UPI,Weekend family meal,2025-12
+TXN0021,2025-01-30,Expense,Transportation,Metro & Bus,130.19,Debit Card,Metro smart card recharge,2025-01
+TXN0072,2025-02-17,Expense,Food & Dining,Restaurants,476.33,Net Banking,Weekend family meal,2025-02
+TXN0107,2025-03-04,Income,Salary & Stipend,Monthly Stipend,40399.29,Net Banking,Monthly internship stipend / allowance,2025-03
+TXN0271,2025-06-11,Expense,Shopping,Personal Care,548.66,UPI,Skincare essentials,
+TXN0436,2025-09-12,Expense,Education,Books & Supplies,699.61,UPI,Data analytics textbook,2025-09
+TXN0103,2025-02-05,Expense,Food & Dining,Food Delivery,417.07,Debit Card,Swiggy dinner order,2025-02
