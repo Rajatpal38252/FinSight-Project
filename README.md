@@ -102,7 +102,3 @@ Project No. 09 — Personal Expense Tracker and Budget Dashboard.
 ## Project Demo Video
 
 [Watch FinSight Demo](https://drive.google.com/file/d/1XOEEOU51ykCd5RnLa4IKcW_BrCUFSyQm/view?usp=sharing)
-
-## Project Demo Video
-
-[Watch FinSight Demo](https://drive.google.com/file/d/1XOEEOU51ykCd5RnLa4IKcW_BrCUFSyQm/view?usp=sharing)
